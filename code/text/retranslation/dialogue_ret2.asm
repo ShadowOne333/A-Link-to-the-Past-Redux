@@ -100,8 +100,8 @@ dialogue_table2:
 ;----------------------------------------
 .message_360:
 	db "!{Tha}nk !{you}! !{Tha}t!{s_}!{the} Red",!Line2
-	db "Poti!{on}. Dr!{in}k !{it} !{to} !{re}!{st}!{or}e",!Line3
-	db "!{you}r health.",!End
+	db "Poti!{on}. Dr!{in}k !{it} !{to} !{re}!{st}o!{re} !{you}r",!Line3
+	db "health.",!End
 ;----------------------------------------
 .message_361:
 	db "!{Tha}nk !{you}! !{The}!{se} !{are_}Arrows.",!Line2
@@ -135,7 +135,7 @@ dialogue_table2:
 	db "!{to} !{thi}s Pyramid.",!WaitKey,!Scroll
 	db "And !{to} !{thin}k !{you} w!{er}e a!{ble} !{to}",!Scroll
 	db "!{so}!{me}how defe!{at_}my !{do}u!{ble}, !{the}",!Scroll
-	db "Dark B!{is}hop Agahnim, t!{wi}ce no",!WaitKey,!Scroll
+	db "Dark B!{is}hop Agahnim, t!{wi}ce, no",!WaitKey,!Scroll
 	db "less!",!WaitKey,!Scroll
 	db "But !{ev}!{en_}!{so}, !{you} !{wi}ll n!{ev}!{er}",!Scroll
 	db "w!{re}!{st} !{the} Tri!{for}ce !{fro}m my",!Scroll
@@ -148,8 +148,8 @@ dialogue_table2:
 .message_368:	; Ganon's 2nd phase
 	db "Not !{ba}d, l!{it}tle br!{at}! But let's",!Line2
 	db "!{se}e how !{you} !{do} ag!{ain}!{st} my",!Line3
-	db "ultim!{at}e technique !{of}",!WaitKey,!Scroll
-	db "darkness! Take !{thi}s!",!End
+	db "ultim!{at}e technique !{of} darkness!",!WaitKey,!Scroll
+	db "Take !{thi}s!",!End
 ;----------------------------------------
 .message_369:
 	db "Hey, kid! !{Thi}s h!{er}e!{s_}a !{hi}deout",!Line2
@@ -158,8 +158,8 @@ dialogue_table2:
 	db "Any!{wa}y, a !{for}m!{er_}!{me}m!{be}r's",!Scroll
 	db "!{be}!{en_}h!{an}g!{in}' ar!{ound} !{the}",!Scroll
 	db "!{en}!{tr}!{an}ce !{to} !{the} Des!{er}t !{of}",!WaitKey,!Scroll
-	db "My!{st}!{er}y. I w!{on}d!{er_}!{wh}!{at_}he's",!Scroll
-	db "!{up} !{to}!{Dots}",!End
+	db "My!{st}!{er}y. I w!{on}d!{er_}!{wh}!{at_}he!{s_}!{up}",!Scroll
+	db "!{to}!{Dots}",!End
 ;----------------------------------------
 .message_370:
 	db "Yo, !{Name}! !{Thi}s us!{ed_}!{to} !{be} a",!Line2
@@ -189,9 +189,9 @@ dialogue_table2:
 	db !Speed02,!Line1
 	db "If !{on}e w!{it}h a righteous h!{ear}t",!Line2
 	db "!{to}u!{che}s !{it}, a righteous w!{is}h",!Line3
-	db "!{wi}ll !{be} gr!{an}ted. But if !{on}e",!WaitKey,!Scroll
-	db "w!{it}h !{an} !{ev}il h!{ear}t !{to}u!{che}s !{it},",!Scroll
-	db "!{an} !{ev}il w!{is}h !{wi}ll !{be} gr!{an}ted."
+	db "!{wi}ll !{be} gr!{an}ted. But if !{on}e w!{it}h",!WaitKey,!Scroll
+	db "!{an} !{ev}il h!{ear}t !{to}u!{che}s !{it}, !{an}",!Scroll
+	db "!{ev}il w!{is}h !{wi}ll !{be} gr!{an}ted."
 	db !Speed01,!WaitKey,!Line1
 	db "!{4_}!{4_}!{4_}!{4_}!{4_}!{4_}!{4_}!{4_}!{4_}!{4_}!{2_}",!Line2
 	db "!{4_}!{4_}!{4_}!{4_}!{4_}!{4_}!{4_}!{4_}!{4_}!{4_}!{2_}",!Line3
@@ -234,8 +234,8 @@ dialogue_table2:
 	db "!{4_}!{4_}!{4_}!{4_}!{4_}!{4_}!{4_}!{4_}!{4_}!{4_}!{2_}"
 	db !Speed02,!Line1
 	db "!{The} Tri!{for}ce a!{wa}!{it}s a new",!Line2
-	db "m!{ast}!{er}. Its ""Gold!{en_}Pow!{er}"" !{is}",!Line3
-	db "!{in} !{you}r h!{and}s."
+	db "m!{ast}!{er}. Its ""Gold!{en_}Pow!{er}"" !{is} !{in}",!Line3
+	db "!{you}r h!{and}s."
 	db !Speed01,!WaitKey,!Line1
 	db "!{4_}!{4_}!{4_}!{4_}!{4_}!{4_}!{4_}!{4_}!{4_}!{4_}!{2_}",!Line2
 	db "!{4_}!{4_}!{4_}!{4_}!{4_}!{4_}!{4_}!{4_}!{4_}!{4_}!{2_}",!Line3
@@ -249,11 +249,10 @@ dialogue_table2:
 	db "b!{ast}ard!",!End
 ;----------------------------------------
 .message_373:
-	db "-!{hi}c- I saw !{on}e he!{ck} !{of} a",!Line2
-	db "!{la}dy!{Dots} She !{wa}s ab!{so}lutely",!Line3
-	db "!{in}c!{re}!{di}!{ble}!{Dots} Up !{the} riv!{er_}!{at}",!WaitKey,!Scroll
-	db "!{the} W!{at}!{er}f!{all_}!{of} W!{is}!{hi}ng!{Dots} Wh!{at}",!Scroll
-	db "a !{be}auty.",!WaitKey,!Scroll
+	db "-!{hi}c- I saw !{on}e he!{ck} !{of} a !{la}dy!{Dots}",!Line2
+	db "She !{wa}s ab!{so}lute!{ly_}!{in}c!{re}!{di}!{ble}!{Dots}",!Line3
+	db "Up !{the} riv!{er_}!{at_}!{the} W!{at}!{er}fall",!WaitKey,!Scroll
+	db "!{of} W!{is}!{hi}ng!{Dots} Wh!{at_}a !{be}auty.",!WaitKey,!Scroll
 	db "!{Name}, !{you}'ve !{go}tta !{go} !{me}et",!Scroll
 	db "h!{er_}!{at_}le!{ast} !{on}ce. !{You} a!{re}",!Scroll
 	db "!{go}nna !{re}al!{ly_}like h!{er}.",!End
@@ -286,8 +285,8 @@ dialogue_table2:
 	db "Sa!{has}rah!{la}.",!End
 ;----------------------------------------
 .message_380:
-	db "I'm s!{or}ry, but !{you} !{do}n't",!Line2
-	db "!{se}em !{to} !{have} !{en}ough r!{up}ees!{Dots}",!End
+	db "I'm s!{or}ry, but !{you} !{do}!{nt_}!{se}em",!Line2
+	db "!{to} !{have} !{en}ough r!{up}ees!{Dots}",!End
 ;----------------------------------------
 .message_381:
 	db "Clu!{ck} clu!{ck}!{Dots} oh, my! W-!{wh}!{at}'s",!Line2
@@ -321,7 +320,7 @@ dialogue_table2:
 ;----------------------------------------
 .message_385:
 	db "Let!{s_}!{se}e if !{you} !{can_}w!{in} r!{up}ees",!Line2
-	db "!{or} if !{you} !{lo}!{se} em. A s!{in}gle",!Line3
+	db "!{or} if !{you} !{lo}!{se} 'em. A s!{in}gle",!Line3
 	db "r!{ound} co!{st}s 100 r!{up}ees.",!WaitKey,!Scroll
 	db "Will !{you} !{tr}y !{you}r lu!{ck}?",!Scroll
 	db "!{4_}> I'll p!{la}y",!Scroll

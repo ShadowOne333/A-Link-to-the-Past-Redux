@@ -57,8 +57,8 @@ dialogue_table1:
 	db "2- !{Number02}. 3- !{Number03}",!End
 ;----------------------------------------
 .message_005:
-	db "I c!{an}'t !{ent}!{er_}!{the}!{re} w!{hi}le !{be}!{in}g",!Line2
-	db "fol!{lo}!{we}d.",!End
+	db "!{You} c!{an}'t !{ent}!{er_}!{the}!{re} w!{hi}le",!Line2
+	db "!{be}!{ing_}fol!{lo}!{we}d.",!End
 ;----------------------------------------
 .message_006:
 	db !Speed00,!Line1
@@ -102,8 +102,8 @@ dialogue_table1:
 	db "!{Name}, I'm !{go}!{ing_}!{out_}!{for} a",!Line2
 	db "l!{it}tle w!{hi}le.",!WaitKey,!Line3
 	db "D!{on}'t w!{or}ry. I'll !{be} !{ba}!{ck} by",!Scroll
-	db "m!{or}n!{in}g. Plea!{se} !{do}!{nt_}leave",!Scroll
-	db "!{the} hou!{se}.",!End
+	db "m!{or}n!{in}g. Plea!{se} !{do}!{nt_}leave !{the}",!Scroll
+	db "hou!{se}.",!End
 ;----------------------------------------
 .message_014:
 	db "Ugh!{Dots} !{Name}, I !{di}d!{nt_}!{wa}nt !{to}",!Line2
@@ -113,10 +113,10 @@ dialogue_table1:
 	db "!{up} my sw!{or}d !{and_}!{sh}ield!{Dots}",!WaitKey,!Scroll
 	db "If !{you} hold B !{to} ch!{an}nel !{pow}!{er}",!Scroll
 	db "!{in}!{to} !{the} sw!{or}d, !{you} c!{an}",!Scroll
-	db "unlea!{sh} a technique !{tha}t's",!WaitKey,!Scroll
-	db "!{lo}ng !{be}!{en_}pass!{ed_}!{do}wn !{in} our",!Scroll
-	db "family. Be su!{re_}!{to} !{ma}ke u!{se} !{of}",!Scroll
-	db "!{it}, !{Name}!{Dots}",!WaitKey,!Scroll
+	db "unlea!{sh} a technique !{tha}t!{s_}!{lo}ng",!WaitKey,!Scroll
+	db "!{be}!{en_}pass!{ed_}!{do}wn !{in} our family.",!Scroll
+	db "Be su!{re_}!{to} !{ma}ke u!{se} !{of} !{it},",!Scroll
+	db "!{Name}!{Dots}",!WaitKey,!Scroll
 	db "Now, !{go} !{re}scue Pr!{in}cess Zelda.",!Scroll
 	db "!{You} a!{re}!{Dots} !{the} pr!{in}cess's!{Dots}",!Scroll
 	db "!{on}ly!{Dots}",!End
@@ -144,9 +144,9 @@ dialogue_table1:
 	db "p!{re}ss!{ing_}B. D!{on}'t !{you} !{for}!{get}!",!End
 ;----------------------------------------
 .message_019:
-	db "!{The} g!{lo}w!{ing_}!{ma}rk !{on} !{you}r !{ma}p",!Line2
-	db "!{is} !{you}r !{des}t!{in}!{at}i!{on}. Did !{you}",!Line3
-	db "!{know} th!{at_}al!{re}ady, kid?",!End
+	db "!{The} g!{lo}w!{ing_}!{ma}rk !{on} !{you}r !{ma}p !{is}",!Line2
+	db "!{you}r !{des}t!{in}!{at}i!{on}. Did !{you} !{know}",!Line3
+	db "th!{at_}al!{re}ady, kid?",!End
 ;----------------------------------------
 .message_020:
 	db "P!{re}ss A !{in} !{fro}nt !{of} !{che}!{st}s !{to}",!Line2
@@ -166,8 +166,7 @@ dialogue_table1:
 .message_023:
 	db "Oh, Pr!{in}cess Zelda, !{you} a!{re}",!Line2
 	db "safe! And !{you}, !{Name}, app!{ear}",!Line3
-	db "!{to} !{be} !{the} !{on}e !{wh}o !{re}scued",!WaitKey,!Scroll
-	db "h!{er}.",!End
+	db "!{to} !{be} !{the} !{on}e !{wh}o !{re}scu!{ed_}h!{er}.",!End
 ;----------------------------------------
 .message_024:
 	db "!{Name}, I s!{en}!{se} th!{at_}!{so}!{me} k!{in}d",!Line2
@@ -182,8 +181,8 @@ dialogue_table1:
 	db "n!{ear}by vil!{la}ge !{is} !{on}e !{of} !{the}",!Scroll
 	db "!{des}c!{en}d!{an}ts !{of} !{the} S!{ev}!{en}",!WaitKey,!Scroll
 	db "Sages. I'd !{get} !{st}art!{ed_}by",!Scroll
-	db "pay!{ing_}!{hi}m a v!{is}!{it}, as he",!Scroll
-	db "!{sh}ould !{have} m!{or}e !{to} tell !{you}.",!WaitKey,!Scroll
+	db "pay!{ing_}!{hi}m a v!{is}!{it}, as he !{sh}ould",!Scroll
+	db "!{have} m!{or}e !{to} tell !{you}.",!WaitKey,!Scroll
 	db "Let!{s_}!{ma}rk !{hi}s hou!{se} !{on} !{you}r",!Scroll
 	db "!{ma}p.",!Sound2D,!WaitKey,!Scroll
 	db "Now, !{wh}!{en_}!{you} depart, !{you}",!Scroll
@@ -230,9 +229,9 @@ dialogue_table1:
 	db "!{to} !{tha}nk !{for} my f!{re}e!{do}m.",!WaitKey,!Line3
 	db "Wh!{en_}I !{wa}s impr!{is}!{on}ed, !{the}",!Scroll
 	db "b!{is}hop said, ""Once !{you} !{be}!{com}e",!Scroll
-	db "!{the} f!{in}al sacrifice, !{the} !{se}al",!WaitKey,!Scroll
-	db "!{of} !{the} S!{ev}!{en_}Sages !{wi}ll !{be}",!Scroll
-	db "brok!{en_}!{at_}l!{ast}.""",!WaitKey,!Scroll
+	db "!{the} f!{in}al sacrifice, !{the} !{se}al !{of}",!WaitKey,!Scroll
+	db "!{the} S!{ev}!{en_}Sages !{wi}ll !{be} brok!{en}",!Scroll
+	db "!{at_}l!{ast}.""",!WaitKey,!Scroll
 	db "!{Name}, !{you} !{mu}!{st} !{not} let !{the}",!Scroll
 	db "k!{in}g!{do}m !{of} Hyrule f!{all_}!{in}!{to} !{hi}s",!Scroll
 	db "clut!{che}s. If !{the} !{se}al !{is} brok!{en},",!WaitKey,!Scroll
@@ -260,9 +259,9 @@ dialogue_table1:
 	db "!{the} l!{ast}.",!WaitKey,!Scroll
 	db "!{The} b!{is}hop !{wh}o !{re}c!{ent}ly",!Scroll
 	db "!{sh}ow!{ed_}!{up} !{at_}!{the} c!{ast}le,",!Scroll
-	db "Agahnim, !{be}li!{ev}es he c!{an}",!WaitKey,!Scroll
-	db "b!{re}ak !{the} !{se}al !{of} !{the} S!{ev}!{en}",!Scroll
-	db "Sages by !{do}!{ing_}!{thi}s.",!WaitKey,!Scroll
+	db "Agahnim, !{be}li!{ev}es he !{can_}b!{re}ak",!WaitKey,!Scroll
+	db "!{the} !{se}al !{of} !{the} S!{ev}!{en_}Sages by",!Scroll
+	db "!{do}!{ing_}!{thi}s.",!WaitKey,!Scroll
 	db "I am h!{er}e !{in} !{the} dunge!{on} !{of} !{the}",!Scroll
 	db "c!{ast}le.",!WaitKey,!Scroll
 	db "Plea!{se} help !{me}!{Dots}",!End
@@ -284,19 +283,17 @@ dialogue_table1:
 	db "help us.",!End
 ;----------------------------------------
 .message_034:
-	db "!{Thi}s !{di}sp!{la}y !{sh}ould !{be}",!Line2
-	db "mova!{ble}. Do !{you} !{have} a",!Line3
-	db "L!{an}t!{er}n? It!{s_}p!{it}ch b!{la}!{ck}",!WaitKey,!Scroll
-	db "!{in}side, !{and_}!{you} c!{an}'t !{se}e",!Scroll
-	db "w!{it}h!{out_}!{on}e.",!WaitKey,!Scroll
-	db "If !{you}'!{re_}!{re}ady, let!{s_}!{get} !{to}",!Scroll
-	db "!{it}! Help !{me} pu!{sh} !{it} !{fro}m !{the}",!Scroll
-	db "left!",!End
+	db "!{Thi}s !{di}sp!{la}y !{sh}ould !{be} mova!{ble}.",!Line2
+	db "Do !{you} !{have} a L!{an}t!{er}n? It's",!Line3
+	db "p!{it}ch b!{la}!{ck} !{in}side, !{and_}!{you}",!WaitKey,!Scroll
+	db "c!{an}'t !{se}e w!{it}h!{out_}!{on}e.",!WaitKey,!Scroll
+	db "If !{you}'!{re_}!{re}ady, let!{s_}!{get} !{to} !{it}!",!Scroll
+	db "Help !{me} pu!{sh} !{it} !{fro}m !{the} left!",!End
 ;----------------------------------------
 .message_035:
-	db "Try pull!{ing_}!{thi}s l!{ev}!{er}. Hold A",!Line2
-	db "!{to} grab !{it}, th!{en_}pull by",!Line3
-	db "p!{re}ss!{ing_}!{do}wn !{on} !{the} D-pad.",!End
+	db "Try pull!{ing_}!{thi}s l!{ev}!{er}. Hold A !{to}",!Line2
+	db "grab !{it}, !{the}n pull by p!{re}ss!{in}g",!Line3
+	db "!{do}wn !{on} !{the} D-pad.",!End
 ;----------------------------------------
 .message_036:
 	db "All right, let!{s_}!{get} !{out_}!{of} h!{er}e",!Line2
@@ -328,18 +325,18 @@ dialogue_table1:
 	db "!{for}tune tell!{er}.",!End
 ;----------------------------------------
 .message_039:
-	db "!{Name}, !{you} !{are_}w!{on}d!{er}ful! As",!Line2
-	db "I thought, !{the} !{pow}!{er_}!{of} !{the}",!Line3
-	db "H!{er}o !{re}!{st}s w!{it}!{hi}n !{you}!",!WaitKey,!Scroll
+	db "!{Name}, !{you} !{are_}w!{on}d!{er}ful! As I",!Line2
+	db "thought, !{the} !{pow}!{er_}!{of} !{the} H!{er}o",!Line3
+	db "!{re}!{st}s !{wi}!{thin} !{you}!",!WaitKey,!Scroll
 	db "Now, !{all_}!{tha}t!{s_}left !{is} !{to} obt!{ain}",!Scroll
 	db "!{the} M!{ast}!{er_}Sw!{or}d. !{You} !{wi}ll",!Scroll
 	db "defe!{at_}!{the} b!{is}hop!",!End
 ;----------------------------------------
 .message_040:
 	db !Window02,!Speed03
-	db "!{Name}! Help! !{The} c!{ast}le",!Line2
-	db "guards !{are_}!{com}!{ing_}!{in}!{to} !{the}",!Line3
-	db "C!{ha}pel! AIEEEEE!",!End
+	db "!{Name}! Help! !{The} c!{ast}le guards",!Line2
+	db "!{are_}!{com}!{ing_}!{in}!{to} !{the} C!{ha}pel!",!Line3
+	db "AIEEEEE!",!End
 ;----------------------------------------
 .message_041:
 	db "Aft!{er_}pass!{ing_}through !{the}!{se}",!Line2
@@ -416,10 +413,9 @@ dialogue_table1:
 	db "eld!{er_}!{and_}!{des}c!{en}d!{an}t !{of} !{the}",!Line3
 	db "S!{ev}!{en_}Sages.",!WaitKey,!Scroll
 	db "!{Dots}!{Dots}Truly?",!WaitKey,!Scroll
-	db "!{Name}, I'm !{ast}!{on}!{is}hed th!{at}",!Scroll
-	db "a !{you}ng m!{an} like !{you} !{is}",!Scroll
-	db "s!{ear}c!{hi}ng !{for} !{the} sw!{or}d !{of}",!WaitKey,!Scroll
-	db "!{ev}il!{s_}b!{an}e.",!WaitKey,!Scroll
+	db "!{Name}, I'm !{ast}!{on}!{is}h!{ed_}th!{at_}a",!Scroll
+	db "!{you}ng m!{an} like !{you} !{is} s!{ear}c!{hi}ng",!Scroll
+	db "!{for} !{the} sw!{or}d !{of} !{ev}il!{s_}b!{an}e.",!WaitKey,!Scroll
 	db "Not !{just} !{an}y!{on}e !{can_}!{wi}eld !{thi}s",!Scroll
 	db "b!{la}de. We !{have} a leg!{en}d say!{in}g",!Scroll
 	db "th!{at_}!{on}!{ly_}a H!{er}o !{wh}o defe!{at}s",!WaitKey,!Scroll
@@ -458,8 +454,8 @@ dialogue_table1:
 	db "!{the} c!{ast}le th!{at_}c!{on}nects !{the}",!Scroll
 	db "L!{ight_}!{and_}Dark W!{or}lds.",!WaitKey,!Scroll
 	db "To save our w!{or}ld, !{you} !{mu}!{st}",!Scroll
-	db "take pos!{se}ssi!{on} !{of} !{the}",!Scroll
-	db "Gold!{en_}Pow!{er}!",!WaitKey,!Scroll
+	db "take pos!{se}ssi!{on} !{of} !{the} Gold!{en}",!Scroll
+	db "Pow!{er}!",!WaitKey,!Scroll
 	db "Beg!{in} by !{re}scu!{ing_}!{the} s!{ev}!{en}",!Scroll
 	db "!{ma}id!{en}s !{des}c!{en}d!{ed_}!{fro}m !{the}",!Scroll
 	db "S!{ev}!{en_}Sages. !{The}ir !{pow}!{er_}!{wi}ll",!WaitKey,!Scroll
@@ -479,13 +475,13 @@ dialogue_table1:
 	db "Seek !{the} Mo!{on} P!{ear}l !{in} !{the}",!Scroll
 	db "!{to}w!{er_}!{on} Hebra Mount!{ain}. It",!Scroll
 	db "!{pro}tects ag!{ain}!{st} !{the} Dark",!WaitKey,!Scroll
-	db "W!{or}ld!{s_}!{ma}gic !{so} !{you} c!{an}",!Scroll
-	db "!{re}t!{ain} !{you}r h!{er}oic !{for}m.",!End
+	db "W!{or}ld!{s_}!{ma}gic !{so} !{you} !{can_}!{re}t!{ain}",!Scroll
+	db "!{you}r h!{er}oic !{for}m.",!End
 ;----------------------------------------
 .message_055:
 	db "A helpful !{it}em !{is} !{hi}dd!{en_}!{in} a",!Line2
-	db "cave e!{ast} !{of} Lake Hylia. Go",!Line3
-	db "!{get} !{it}!",!End
+	db "cave e!{ast} !{of} Lake Hylia. Go !{get}",!Line3
+	db "!{it}!",!End
 ;----------------------------------------
 .message_056:
 	db "Oh? So !{you}'ve obt!{ain}!{ed_}!{the}",!Line2
@@ -518,10 +514,9 @@ dialogue_table1:
 	db "eld!{er_}!{and_}!{des}c!{en}d!{an}t !{of} !{the}",!Line3
 	db "S!{ev}!{en_}Sages.",!WaitKey,!Scroll
 	db "!{Dots}!{Dots}Truly?",!WaitKey,!Scroll
-	db "!{Name}, I'm !{ast}!{on}!{is}hed th!{at}",!Scroll
-	db "a !{you}ng m!{an} like !{you} !{is}",!Scroll
-	db "s!{ear}c!{hi}ng !{for} !{the} sw!{or}d !{of}",!WaitKey,!Scroll
-	db "!{ev}il!{s_}b!{an}e.",!WaitKey,!Scroll
+	db "!{Name}, I'm !{ast}!{on}!{is}h!{ed_}th!{at_}a",!Scroll
+	db "!{you}ng m!{an} like !{you} !{is} s!{ear}c!{hi}ng",!Scroll
+	db "!{for} !{the} sw!{or}d !{of} !{ev}il!{s_}b!{an}e.",!WaitKey,!Scroll
 	db "Not !{just} !{an}y!{on}e !{can_}!{wi}eld !{thi}s",!Scroll
 	db "b!{la}de. We !{have} a leg!{en}d say!{in}g",!Scroll
 	db "th!{at_}!{on}!{ly_}a H!{er}o !{wh}o defe!{at}s",!WaitKey,!Scroll
@@ -540,14 +535,14 @@ dialogue_table1:
 	db "P!{en}d!{an}t !{of} Courage.",!WaitKey,!Scroll
 	db "At !{the} ti!{me} !{wh}!{en_}!{the} !{se}al !{of}",!Scroll
 	db "!{the} S!{ev}!{en_}Sages !{wa}s c!{re}!{at}ed,",!Scroll
-	db "mo!{st} !{of} !{the}m sad!{ly_}p!{er}!{is}hed",!WaitKey,!Scroll
-	db "!{in} !{the} fi!{er}ce b!{at}tles ag!{ain}!{st}",!Scroll
-	db "!{the} dem!{on}s.",!WaitKey,!Scroll
+	db "mo!{st} !{of} !{the}m sad!{ly_}p!{er}!{is}h!{ed_}!{in}",!WaitKey,!Scroll
+	db "!{the} fi!{er}ce b!{at}tles ag!{ain}!{st} !{the}",!Scroll
+	db "dem!{on}s.",!WaitKey,!Scroll
 	db "But !{the}y say th!{at_}a H!{er}o !{wi}ll",!Scroll
 	db "app!{ear} !{fro}m !{the} !{des}c!{en}d!{an}ts",!Scroll
 	db "!{of} !{the} Knights K!{in}sm!{en}.",!WaitKey,!Scroll
-	db "!{Dots}I !{se}e. !{You} !{mu}!{st} c!{er}t!{ain}ly",!Scroll
-	db "!{be} th!{at_}H!{er}o.",!WaitKey,!Scroll
+	db "!{Dots}I !{se}e. !{You} !{mu}!{st} c!{er}t!{ain}!{ly_}!{be}",!Scroll
+	db "th!{at_}H!{er}o.",!WaitKey,!Scroll
 	db "Go !{and_}obt!{ain} !{the} !{re}m!{ain}!{in}g",!Scroll
 	db "p!{en}d!{an}ts. And al!{so}, take !{thi}s",!Scroll
 	db "w!{it}h !{you}. !{Thi}s t!{re}asu!{re_}!{has}",!WaitKey,!Scroll
@@ -580,8 +575,8 @@ dialogue_table1:
 ;----------------------------------------
 .message_063:
 	db "Wel!{com}e !{to} !{the} Poti!{on} Shop.",!Line2
-	db "!{The} W!{at}!{er}f!{all_}!{of} W!{is}!{hi}ng !{is}",!Line3
-	db "!{just} ahead.",!End
+	db "!{The} W!{at}!{er}f!{all_}!{of} W!{is}!{hi}ng !{is} !{just}",!Line3
+	db "ahead.",!End
 ;----------------------------------------
 .message_064:
 	db "!{Thi}s cave leads !{ba}!{ck} !{to}",!Line2
@@ -669,61 +664,62 @@ dialogue_table1:
 	db "!{bo}ttles !{are_}full. Hehehe!",!End
 ;----------------------------------------
 .message_081:
-	db "I !{go}t a L!{an}t!{er}n! Now I !{can_}light",!Line2
-	db "t!{or}!{che}s by p!{re}ss!{ing_}Y!",!End
+	db "!{You} !{go}t a L!{an}t!{er}n! Now !{you} c!{an}",!Line2
+	db "l!{ight_}t!{or}!{che}s by p!{re}ss!{ing_}Y!",!End
 ;----------------------------------------
 .message_082:
-	db "It!{s_}a Boom!{er}!{an}g! I'll equip !{it}",!Line2
-	db "w!{it}h Start !{and_}!{give_}!{it} a !{tr}y!",!End
+	db "It!{s_}a Boom!{er}!{an}g! Equip !{it} w!{it}h",!Line2
+	db "Start !{and_}!{give_}!{it} a !{tr}y!",!End
 ;----------------------------------------
 .message_083:
-	db "I f!{ound} a Bow! Now I !{can_}!{sh}oot",!Line2
-	db "arrows!",!WaitKey,!Line3
-	db "Or !{at_}le!{ast} until I run out.",!End
+	db "!{You} f!{ound} a Bow! Now !{you} c!{an}",!Line2
+	db "!{sh}oot arrows!",!WaitKey,!Line3
+	db "Or !{at_}le!{ast} until !{you} run out.",!End
 ;----------------------------------------
 .message_084:
-	db "I !{bo}rrow!{ed_}a Shovel! Ti!{me} !{to}",!Line2
+	db "!{You} !{bo}rrow!{ed_}a Shovel! Ti!{me} !{to}",!Line2
 	db "f!{in}d a !{go}od p!{la}ce !{to} !{di}g holes.",!Line3
-	db "Let!{s_}!{get} !{di}gg!{in}g!",!End
+	db "Get !{di}gg!{in}g!",!End
 ;----------------------------------------
 .message_085:
-	db "Hey, !{it}!{s_}!{the} Magic Cape! I c!{an}",!Line2
-	db "v!{an}!{is}h !{in}!{to} !{thin} air w!{it}h !{thi}s!",!WaitKey,!Line3
-	db "But I !{go}tta w!{at}ch my !{ma}gic",!Scroll
-	db "!{me}t!{er}!",!End
+	db "Hey, !{it}!{s_}!{the} Magic Cape! !{You}",!Line2
+	db "!{can_}v!{an}!{is}h !{in}!{to} !{thin} air w!{it}h",!Line3
+	db "!{thi}s!",!WaitKey,!Scroll
+	db "But !{you} !{go}tta w!{at}ch !{you}r",!Scroll
+	db "!{ma}gic !{me}t!{er}!",!End
 ;----------------------------------------
 .message_086:
-	db "!{Thi}s !{is} Magic Powd!{er}! Let's",!Line2
-	db "try spr!{in}kl!{ing_}!{it} !{on} !{en}emies",!Line3
-	db "!{and_}various oth!{er_}!{thin}gs!",!End
+	db "!{Thi}s !{is} Magic Powd!{er}! Try",!Line2
+	db "spr!{in}kl!{ing_}!{it} !{on} !{en}emies !{and}",!Line3
+	db "various o!{the}r !{thin}gs!",!End
 ;----------------------------------------
 .message_087:
-	db "I !{bo}ught Z!{or}a!{s_}Flipp!{er}s! I c!{an}",!Line2
-	db "s!{wi}m easi!{ly_}through deep w!{at}!{er}",!Line3
-	db "now!",!End
+	db "!{You} !{bo}ught Z!{or}a!{s_}Flipp!{er}s! !{You}",!Line2
+	db "!{can_}s!{wi}m easi!{ly_}through deep",!Line3
+	db "w!{at}!{er_}now!",!End
 ;----------------------------------------
 .message_088:
-	db "I !{go}t !{the} Pow!{er_}G!{lo}ves!",!Line2
+	db "!{You} !{go}t !{the} Pow!{er_}G!{lo}ves!",!Line2
 	db "S!{tr}!{en}gth !{is} s!{we}ll!{ing_}!{in} !{bo}th !{of}",!Line3
-	db "my arms.",!WaitKey,!Scroll
+	db "!{you}r arms.",!WaitKey,!Scroll
 	db "Lift!{ing_}!{up} !{st}!{on}es !{wi}ll !{be} a",!Scroll
 	db "b!{re}eze now!",!End
 ;----------------------------------------
 .message_089:
-	db "I !{go}t !{the} P!{en}d!{an}t !{of} Courage!",!Line2
-	db "Let!{s_}!{sh}ow !{it} !{to} !{the} eld!{er}",!Line3
+	db "!{You} !{go}t !{the} P!{en}d!{an}t !{of}",!Line2
+	db "Courage! Show !{it} !{to} !{the} eld!{er}",!Line3
 	db "Sa!{has}rah!{la}.",!WaitKey,!Scroll
 	db "Two m!{or}e p!{en}d!{an}ts !{re}m!{ain}!",!End
 ;----------------------------------------
 .message_090:
-	db "I !{go}t !{the} P!{en}d!{an}t !{of} W!{is}!{do}m!",!Line2
-	db "And I sudd!{en}!{ly_}feel a b!{it}",!Line3
+	db "!{You} !{go}t !{the} P!{en}d!{an}t !{of} W!{is}!{do}m!",!Line2
+	db "And !{you} sudd!{en}!{ly_}feel a b!{it}",!Line3
 	db "!{st}r!{on}g!{er}!",!WaitKey,!Scroll
 	db "Ti!{me} !{to} !{go} !{for} !{the} f!{in}al",!Scroll
 	db "p!{en}d!{an}t.",!End
 ;----------------------------------------
 .message_091:
-	db "I !{go}t !{the} P!{en}d!{an}t !{of} Pow!{er}!",!Line2
+	db "!{You} !{go}t !{the} P!{en}d!{an}t !{of} Pow!{er}!",!Line2
 	db "Yeah!",!WaitKey,!Line3
 	db "W!{it}h !{all_}th!{re}e p!{en}d!{an}ts, !{it}'s",!Scroll
 	db "ti!{me} !{to} head !{to} !{the} !{for}e!{st} !{and}",!Scroll
@@ -732,70 +728,70 @@ dialogue_table1:
 .message_092:
 	db "!{Thi}s Mu!{sh}room s!{me}lls like",!Line2
 	db "s!{we}et, rott!{en_}fru!{it}.",!WaitKey,!Line3
-	db "I !{can_}!{give_}!{it} !{to} !{so}!{me}!{on}e by",!Scroll
+	db "!{You} !{can_}!{give_}!{it} !{to} !{so}!{me}!{on}e by",!Scroll
 	db "p!{re}ss!{ing_}Y.",!End
 ;----------------------------------------
 .message_093:
-	db "!{Thi}s !{is} !{the} To!{me} !{of} Mu!{do}ra! I",!Line2
-	db "!{can_}u!{se} !{it} !{to} deciph!{er_}!{the}",!Line3
+	db "!{Thi}s !{is} !{the} To!{me} !{of} Mu!{do}ra!",!Line2
+	db "!{You} !{can_}u!{se} !{it} !{to} deciph!{er_}!{the}",!Line3
 	db "!{an}ci!{ent} Hyli!{an} l!{an}guage!",!End
 ;----------------------------------------
 .message_094:
-	db "I f!{ound} !{the} Mo!{on} P!{ear}l! It !{wi}ll",!Line2
-	db "!{pro}tect my !{bo}dy !{fro}m !{the}",!Line3
+	db "!{You} f!{ound} !{the} Mo!{on} P!{ear}l! It",!Line2
+	db "!{wi}ll !{pro}tect !{you}r !{bo}dy !{fro}m !{the}",!Line3
 	db "tw!{is}ted effects !{of} !{the} Gold!{en}",!WaitKey,!Scroll
 	db "Pow!{er}.",!End
 ;----------------------------------------
 .message_095:
-	db "I f!{ound} !{the} Compass! Now, I c!{an}",!Line2
-	db "p!{in}po!{in}t !{the} !{bo}ss m!{on}!{st}!{er}'s",!Line3
-	db "!{lo}c!{at}i!{on}!",!End
+	db "!{You} f!{ound} !{the} Compass! Now,",!Line2
+	db "!{you} !{can_}p!{in}po!{in}t !{the} !{bo}ss",!Line3
+	db "m!{on}!{st}!{er}!{s_}!{lo}c!{at}i!{on}!",!End
 ;----------------------------------------
 .message_096:
-	db "I !{go}t a !{ma}p! I !{can_}p!{re}ss X !{to}",!Line2
-	db "!{se}e !{the} dunge!{on} !{la}y!{out_}!{and_}my",!Line3
-	db "!{lo}c!{at}i!{on}!",!End
+	db "!{You} !{go}t !{the} Map! !{You} !{can_}p!{re}ss",!Line2
+	db "X !{to} !{se}e !{the} dunge!{on} !{la}!{you}t",!Line3
+	db "!{and_}!{you}r !{lo}c!{at}i!{on}!",!End
 ;----------------------------------------
 .message_097:
-	db "I f!{ound} !{the} Ice Rod! It s!{en}ds a",!Line2
-	db "s!{ha}rp c!{hi}ll cleav!{ing_}through",!Line3
+	db "!{You} f!{ound} !{the} Ice Rod! It s!{en}ds",!Line2
+	db "a s!{ha}rp c!{hi}ll cleav!{ing_}through",!Line3
 	db "!{the} air.",!WaitKey,!Scroll
-	db "But I !{go}tta w!{at}ch my !{ma}gic",!Scroll
-	db "!{me}t!{er}!",!End
+	db "But !{you} !{go}tta w!{at}ch !{you}r",!Scroll
+	db "!{ma}gic !{me}t!{er}!",!End
 ;----------------------------------------
 .message_098:
-	db "I f!{ound} !{the} Fi!{re_}Rod! It s!{en}ds",!Line2
-	db "crims!{on} f!{la}!{me}s !{sh}oot!{in}g",!Line3
+	db "!{You} f!{ound} !{the} Fi!{re_}Rod! It",!Line2
+	db "s!{en}ds crims!{on} f!{la}!{me}s !{sh}oot!{in}g",!Line3
 	db "through !{the} air.",!WaitKey,!Scroll
-	db "But I !{go}tta w!{at}ch my !{ma}gic",!Scroll
-	db "!{me}t!{er}!",!End
+	db "But !{you} !{go}tta w!{at}ch !{you}r",!Scroll
+	db "!{ma}gic !{me}t!{er}!",!End
 ;----------------------------------------
 .message_099:
 	db "!{Thi}s !{is} !{the} Eth!{er_}Medalli!{on}! Its",!Line2
 	db "!{ma}gic summ!{on}s icy w!{in}ds !{fro}m",!Line3
 	db "!{the} !{up}p!{er_}!{at}mosph!{er}e.",!WaitKey,!Scroll
-	db "!{Thi}s !{wi}ll !{re}al!{ly_}dr!{ain} my !{ma}gic",!Scroll
+	db "!{Thi}s !{wi}ll !{re}al!{ly_}dr!{ain} !{you}r !{ma}gic",!Scroll
 	db "!{me}t!{er}!",!End
 ;----------------------------------------
 .message_100:
 	db "!{Thi}s !{is} !{the} Bom!{bo}s Medalli!{on}!",!Line2
 	db "Its !{ma}gic !{ma}kes !{the} gr!{ound}",!Line3
 	db "!{er}!{up}t !{in} fi!{er}y exp!{lo}si!{on}s.",!WaitKey,!Scroll
-	db "!{Thi}s !{wi}ll !{re}al!{ly_}dr!{ain} my !{ma}gic",!Scroll
+	db "!{Thi}s !{wi}ll !{re}al!{ly_}dr!{ain} !{you}r !{ma}gic",!Scroll
 	db "!{me}t!{er}!",!End
 ;----------------------------------------
 .message_101:
 	db "!{Thi}s !{is} !{the} Quake Medalli!{on}! Its",!Line2
 	db "!{ma}gic cau!{se}s viol!{ent} t!{re}m!{or}s",!Line3
 	db "!{and_}!{st}uns n!{ear}by !{en}emies.",!WaitKey,!Scroll
-	db "!{Thi}s !{wi}ll !{re}al!{ly_}dr!{ain} my !{ma}gic",!Scroll
+	db "!{Thi}s !{wi}ll !{re}al!{ly_}dr!{ain} !{you}r !{ma}gic",!Scroll
 	db "!{me}t!{er}!",!End
 ;----------------------------------------
 .message_102:
-	db "I !{go}t !{the} Magic Hamm!{er}! Let's",!Line2
-	db "!{go} p!{ound} !{so}!{me} !{st}akes !{in}!{to} !{the}",!Line3
+	db "!{You} !{go}t !{the} Magic Hamm!{er}! Go",!Line2
+	db "p!{ound} !{so}!{me} !{st}akes !{in}!{to} !{the}",!Line3
 	db "gr!{ound}.",!WaitKey,!Scroll
-	db "He!{ck}, I'll p!{ound} !{ev}!{er}y!{thin}g! Bam",!Scroll
+	db "He!{ck}, p!{ound} !{ev}!{er}y!{thin}g! Bam",!Scroll
 	db "!{ba}m ti!{me}!",!End
 ;----------------------------------------
 .message_103:
@@ -804,48 +800,49 @@ dialogue_table1:
 	db "!{pow}!{er}!",!End
 ;----------------------------------------
 .message_104:
-	db "I f!{ound} !{the} C!{an}e !{of} So!{ma}ria!",!Line2
+	db "!{You} f!{ound} !{the} C!{an}e !{of} So!{ma}ria!",!Line2
 	db "Wh!{at_}a my!{st}!{er}ious !{st}aff!{Dots}",!WaitKey,!Line3
-	db "!{Thi}s !{sh}ould !{be} a big help !{wh}!{en_}I",!Scroll
-	db "l!{ear}n how !{to} u!{se} !{it}!",!End
+	db "!{Thi}s !{sh}ould !{be} a big help !{wh}!{en}",!Scroll
+	db "!{you} l!{ear}n how !{to} u!{se} !{it}!",!End
 ;----------------------------------------
 .message_105:
 	db "BOING! !{Thi}s !{is} !{the} Hook!{sh}ot! It",!Line2
 	db "ext!{en}ds, !{it} c!{on}!{tr}acts, !{and}!{Dots}",!Line3
 	db "BOING!",!WaitKey,!Scroll
-	db "I'll grap!{ple} !{all_}k!{in}ds !{of} !{thin}gs!",!End
+	db "!{You} !{can_}grap!{ple} !{all_}k!{in}ds !{of}",!Scroll
+	db "!{thin}gs!",!End
 ;----------------------------------------
 .message_106:
-	db "I f!{ound} !{so}!{me} Bombs! Aft!{er}",!Line2
-	db "p!{la}c!{ing_}a Bomb, I !{can_}pi!{ck} !{it} !{up}",!Line3
-	db "w!{it}h A !{to} throw !{it}!",!End
+	db "!{You} f!{ound} !{so}!{me} Bombs! Aft!{er}",!Line2
+	db "p!{la}c!{ing_}a Bomb, !{you} !{can_}pi!{ck} !{it}",!Line3
+	db "!{up} w!{it}h A !{to} throw !{it}!",!End
 ;----------------------------------------
 .message_107:
-	db "I've !{go}t a Bottle! I !{can_}!{st}!{or}e",!Line2
-	db "m!{an}y !{di}ff!{er}!{ent} !{thin}gs !{in}side",!Line3
-	db "!{and_}u!{se} !{the}m l!{at}!{er}!",!End
+	db "!{You}'ve !{go}t a Bottle! !{You} c!{an}",!Line2
+	db "!{st}!{or}e m!{an}y !{di}ff!{er}!{ent} !{thin}gs",!Line3
+	db "!{in}side !{and_}u!{se} !{the}m l!{at}!{er}!",!End
 ;----------------------------------------
 .message_108:
-	db "I f!{ound} !{the} Big Key! Now I c!{an}",!Line2
+	db "!{You} f!{ound} !{the} Big Key! It c!{an}",!Line2
 	db "un!{lo}!{ck} !{do}!{or}s !{and_}!{che}!{st}s !{tha}t",!Line3
-	db "!{do}!{nt_}op!{en_}w!{it}h n!{or}!{ma}l keys!",!End
+	db "n!{or}!{ma}l keys c!{an}'t!",!End
 ;----------------------------------------
 .message_109:
-	db "I !{go}t !{the} T!{it}!{an}!{s_}M!{it}ts! I c!{an}",!Line2
-	db "now lift !{the} dark, heavy",!Line3
+	db "!{You} !{go}t !{the} T!{it}!{an}!{s_}M!{it}ts! !{You}",!Line2
+	db "!{can_}now lift !{the} dark, heavy",!Line3
 	db "!{st}!{on}es th!{at_}w!{er}e impossi!{ble} !{to}",!WaitKey,!Scroll
 	db "budge!",!End
 ;----------------------------------------
 .message_110:
-	db "I !{re}ceiv!{ed_}!{the} Magic Mirr!{or}!",!Line2
+	db "!{You} !{re}ceiv!{ed_}!{the} Magic Mirr!{or}!",!Line2
 	db "It!{s_}blue, cl!{ear} !{and_}!{be}autiful!{Dots}",!WaitKey,!Line3
-	db "Gaz!{ing_}!{in}!{to} !{it}, I feel like I'm",!Scroll
-	db "!{be}!{ing_}s!{wa}l!{lo}w!{ed_}!{up} !{in}!{to} !{an}oth!{er}",!Scroll
-	db "w!{or}ld!{Dots}",!End
+	db "Gaz!{ing_}!{in}!{to} !{it}, !{you} feel like",!Scroll
+	db "!{you}'!{re_}!{be}!{ing_}s!{wa}l!{lo}w!{ed_}!{up} !{in}!{to}",!Scroll
+	db "!{an}o!{the}r w!{or}ld!{Dots}",!End
 ;----------------------------------------
 .message_111:
 	db "!{Thi}s !{is} !{it}! !{The} M!{ast}!{er_}Sw!{or}d!",!WaitKey,!Line2
-	db "!{Dots}No, I guess !{not}. Too !{ba}d.",!End
+	db "!{Dots}No, guess !{not}. Too !{ba}d.",!End
 ;----------------------------------------
 .message_112:
 	db !Window02,!Speed03
@@ -878,50 +875,50 @@ dialogue_table1:
 	db "!{you}r health !{and_}!{ma}gic !{pow}!{er}.",!End
 ;----------------------------------------
 .message_116:
-	db "I !{bo}rrow!{ed_}a Bug-C!{at}c!{hi}ng Net!",!Line2
-	db "Hmm!{Dots} I w!{on}d!{er_}if I !{can_}c!{at}ch",!Line3
+	db "!{You} !{bo}rrow!{ed_}a Bug-C!{at}c!{hi}ng",!Line2
+	db "Net! Hmm!{Dots} May!{be} !{you} !{can_}c!{at}ch",!Line3
 	db "oth!{er_}!{thin}gs !{be}si!{des} !{in}!{se}cts.",!End
 ;----------------------------------------
 .message_117:
-	db "I f!{ound} !{the} Blue Tunic! W!{ear}!{in}g",!Line2
-	db "!{thi}s dec!{re}a!{se}s !{the} da!{ma}ge I",!Line3
-	db "take! V!{er}y cool!",!End
+	db "!{You} f!{ound} !{the} Blue Tunic!",!Line2
+	db "W!{ear}!{ing_}!{thi}s dec!{re}a!{se}s !{the}",!Line3
+	db "da!{ma}ge !{you} take! V!{er}y cool!",!End
 ;----------------------------------------
 .message_118:
-	db "I f!{ound} !{the} R!{ed_}Tunic! W!{ear}!{in}g",!Line2
-	db "!{thi}s dec!{re}a!{se}s !{the} da!{ma}ge I",!Line3
-	db "take !{ev}!{en_}m!{or}e !{tha}n !{the} Blue",!WaitKey,!Scroll
-	db "Tunic!",!End
+	db "!{You} f!{ound} !{the} R!{ed_}Tunic!",!Line2
+	db "W!{ear}!{ing_}!{thi}s dec!{re}a!{se}s !{the}",!Line3
+	db "da!{ma}ge !{you} take !{ev}!{en_}m!{or}e",!WaitKey,!Scroll
+	db "!{tha}n !{the} Blue Tunic!",!End
 ;----------------------------------------
 .message_119:
-	db "All right! My sw!{or}d !{just} !{go}t",!Line2
-	db "!{st}r!{on}g!{er}! I feel !{it}s !{pow}!{er}",!Line3
-	db "f!{lo}w!{ing_}through my !{bo}dy!",!End
+	db "All right! !{You}r sw!{or}d !{just} !{go}t",!Line2
+	db "!{st}r!{on}g!{er}! !{You} feel !{it}s !{pow}!{er}",!Line3
+	db "f!{lo}w!{ing_}through !{you}r !{bo}dy!",!End
 ;----------------------------------------
 .message_120:
-	db "I f!{ound} !{the} Mirr!{or} S!{hi}eld! It",!Line2
-	db "!{can_}deflect !{be}ams I couldn't",!Line3
-	db "b!{lo}!{ck} w!{it}h my old !{sh}ield.",!End
+	db "!{You} f!{ound} !{the} Mirr!{or} S!{hi}eld! It",!Line2
+	db "!{can_}deflect !{be}ams !{you} couldn't",!Line3
+	db "b!{lo}!{ck} w!{it}h !{you}r old s!{hi}eld.",!End
 ;----------------------------------------
 .message_121:
-	db "I !{go}t !{the} C!{an}e !{of} Byra! If I",!Line2
-	db "!{wa}ve !{it} !{on}ce through !{the} air, a",!Line3
-	db "r!{ing_}!{of} l!{ight_}!{wi}ll !{pro}tect me!",!End
+	db "!{You} !{go}t !{the} C!{an}e !{of} Byra! Wave",!Line2
+	db "!{it} !{on}ce through !{the} air, !{and_}a",!Line3
+	db "r!{ing_}!{of} l!{ight_}!{wi}ll !{pro}tect !{you}!",!End
 ;----------------------------------------
 .message_122:
-	db "Eh? It!{s_}!{lo}!{ck}ed. If I !{ha}d !{the}",!Line2
-	db "Big Key, I m!{ight_}!{be} a!{ble} !{to} op!{en}",!Line3
-	db "!{it}!",!End
+	db "Eh? It!{s_}!{lo}!{ck}ed. If !{you} !{ha}d !{the}",!Line2
+	db "Big Key, !{you} m!{ight_}!{be} a!{ble} !{to}",!Line3
+	db "op!{en_}!{it}!",!End
 ;----------------------------------------
 .message_123:
-	db "I !{do}!{nt_}!{have} !{en}ough !{ma}gic",!Line2
-	db "!{pow}!{er}. I guess I c!{an}'t u!{se} !{thi}s",!Line3
-	db "r!{ight_}now.",!End
+	db "!{You} !{do}!{nt_}!{have} !{en}ough !{ma}gic",!Line2
+	db "!{pow}!{er}. Guess !{you} c!{an}'t u!{se}",!Line3
+	db "!{thi}s r!{ight_}now.",!End
 ;----------------------------------------
 .message_124:
-	db "I !{go}t !{the} Pegasus Boots! If I",!Line2
-	db "hold !{do}wn A, I !{can_}ram !{in}!{to}",!Line3
-	db "!{en}emies w!{it}h a da!{sh} !{at}ta!{ck}!",!End
+	db "!{You} !{go}t !{the} Pegasus Boots!",!Line2
+	db "Hold !{do}wn A !{to} ram !{in}!{to} !{en}emies",!Line3
+	db "w!{it}h a da!{sh} !{at}ta!{ck}!",!End
 ;----------------------------------------
 .message_125:
 	db "Wh!{at}? !{Tha}t!{s_}a!{ma}z!{in}g! I",!Line2
@@ -970,21 +967,22 @@ dialogue_table1:
 	db "!{st}op !{ha}rass!{ing_}us t!{re}es!",!End
 ;----------------------------------------
 .message_131:
-	db "I !{go}t !{the} P!{en}d!{an}t !{of} W!{is}!{do}m!",!WaitKey,!Line2
+	db "!{You} !{go}t !{the} P!{en}d!{an}t !{of} W!{is}!{do}m!",!WaitKey,!Line2
 	db "Yeah!",!WaitKey,!Line3
 	db "W!{it}h !{all_}th!{re}e p!{en}d!{an}ts, !{it}'s",!Scroll
 	db "ti!{me} !{to} head !{to} !{the} !{for}e!{st} !{and}",!Scroll
 	db "!{re}!{tr}i!{ev}e !{the} M!{ast}!{er_}Sw!{or}d!",!End
 ;----------------------------------------
 .message_132:
-	db "I !{go}t !{the} P!{en}d!{an}t !{of} Pow!{er}! And",!Line2
-	db "I sudd!{en}!{ly_}feel a b!{it} !{st}r!{on}g!{er}!",!WaitKey,!Line3
+	db "!{You} !{go}t !{the} P!{en}d!{an}t !{of} Pow!{er}!",!Line2
+	db "And !{you} sudd!{en}!{ly_}feel a b!{it}",!Line3
+	db "!{st}r!{on}g!{er}!",!WaitKey,!Scroll
 	db "Ti!{me} !{to} !{go} !{for} !{the} f!{in}al",!Scroll
 	db "p!{en}d!{an}t.",!End
 ;----------------------------------------
 .message_133:
-	db "Well, let!{s_}!{get} !{to} !{it}! !{Thi}s !{is}",!Line2
-	db "!{the} Shoot!{ing_}Gall!{er}y. F!{or} 20",!Line3
+	db "Well, let!{s_}!{get} !{to} !{it}! !{Thi}s !{is} !{the}",!Line2
+	db "Shoot!{ing_}Gall!{er}y. F!{or} 20",!Line3
 	db "r!{up}ees, I'll !{give_}!{you} 5 arrows.",!WaitKey,!Scroll
 	db "C!{on}!{se}cutive !{hi}ts !{wi}ll sc!{or}e !{you}",!Scroll
 	db "big pr!{of}!{it}s!",!WaitKey,!Scroll
@@ -1025,8 +1023,8 @@ dialogue_table1:
 	db "!{4_}!{3_}No, I !{di}dn't",!Choose,!End
 ;----------------------------------------
 .message_140:
-	db "I like h!{on}e!{st} peo!{ple}, !{so} I'll",!Line2
-	db "!{give_}!{you} !{some}!{thin}g !{be}tt!{er_}!{in}",!Line3
+	db "I like h!{on}e!{st} peo!{ple}, !{so} I'll give",!Line2
+	db "!{you} !{so}!{me}th!{ing_}!{be}tt!{er_}!{in}",!Line3
 	db "!{re}turn.",!End
 ;----------------------------------------
 .message_141:
@@ -1039,27 +1037,26 @@ dialogue_table1:
 	db "!{thi}s !{ba}!{ck} !{at_}!{on}ce!",!End
 ;----------------------------------------
 .message_143:
-	db "I !{go}t !{the} Magic Boom!{er}!{an}g! !{Thi}s",!Line2
-	db "!{on}e flies f!{ast}!{er_}!{and_}far!{the}r",!Line3
-	db "!{tha}n my old !{on}e.",!End
+	db "!{You} !{go}t !{the} Magic Boom!{er}!{an}g!",!Line2
+	db "!{Thi}s !{on}e flies f!{ast}!{er_}!{and}",!Line3
+	db "far!{the}r !{tha}n !{you}r old !{on}e.",!End
 ;----------------------------------------
 .message_144:
-	db "My !{sh}ield !{just} !{go}t bigg!{er}!",!Line2
+	db "!{You}r s!{hi}eld !{just} !{go}t bigg!{er}!",!Line2
 	db "Fi!{re}!{ba}lls wo!{nt_}!{be} a !{pro}!{ble}m",!Line3
 	db "!{an}ym!{or}e!",!End
 ;----------------------------------------
 .message_145:
 	db "!{The}!{se} !{are_}!{the} Silv!{er} Arrows!",!Line2
-	db "I'll u!{se} !{the}m !{to} f!{in}!{is}h !{of}f",!Line3
-	db "G!{an}!{on}!",!End
+	db "U!{se} !{the}m !{to} f!{in}!{is}h !{of}f G!{an}!{on}!",!End
 ;----------------------------------------
 .message_146:
-	db "My !{bo}ttle !{go}t fill!{ed_}w!{it}h !{the}",!Line2
+	db "!{You}r !{bo}ttle !{go}t fill!{ed_}w!{it}h !{the}",!Line2
 	db "G!{re}!{en_}Poti!{on}! One he!{ck} !{of} a",!Line3
 	db "!{ba}rg!{ain}!",!End
 ;----------------------------------------
 .message_147:
-	db "My sw!{or}d !{go}t !{ev}!{en} !{st}r!{on}g!{er}",!Line2
+	db "!{You}r sw!{or}d !{go}t !{ev}!{en_}!{st}r!{on}g!{er}",!Line2
 	db "!{tha}n !{be}!{for}e! It feels !{wa}rm !{to}",!Line3
 	db "!{the} !{to}uch!{Dots}",!End
 ;----------------------------------------
@@ -1096,13 +1093,13 @@ dialogue_table1:
 	db "d!{ear} fri!{en}d !{of} m!{in}e !{you} !{sh}ould",!Scroll
 	db "!{me}et !{at_}!{the} W!{at}!{er}f!{all_}!{of}",!WaitKey,!Scroll
 	db "W!{is}!{hi}ng.",!WaitKey,!Scroll
-	db "H!{er}e!{s_}!{you}r r!{up}ees, !{and}",!Scroll
-	db "my !{ble}ss!{ing_}as !{we}ll.",!End
+	db "H!{er}e !{are_}!{you}r r!{up}ees, !{and_}my",!Scroll
+	db "!{ble}ss!{ing_}as !{we}ll.",!End
 ;----------------------------------------
 .message_153:
-	db "Ah!{Dots} W!{at}ch !{you}r !{st}ep. !{The}!{re}",!Line2
-	db "!{are_}holes !{in} !{the} gr!{ound}. Could",!Line3
-	db "!{you} turn r!{ight_}h!{er}e?",!WaitKey,!Scroll
+	db "Ah!{Dots} W!{at}ch !{you}r !{st}ep. !{The}!{re} a!{re}",!Line2
+	db "holes !{in} !{the} gr!{ound}. Could !{you}",!Line3
+	db "turn r!{ight_}h!{er}e?",!WaitKey,!Scroll
 	db "By !{the} !{wa}y, !{do} !{you} !{ha}pp!{en_}!{to}",!Scroll
 	db "!{be} s!{ear}c!{hi}ng !{for} !{the} Gold!{en}",!Scroll
 	db "Pow!{er}? !{The} road ahead !{is} full",!WaitKey,!Scroll
@@ -1112,7 +1109,7 @@ dialogue_table1:
 	db "!{en}deav!{or}.",!WaitKey,!Scroll
 	db "P!{er}!{ha}ps I say !{to}o !{mu}ch, but",!Scroll
 	db "!{ple}a!{se} !{do}!{nt_}!{be} !{to}o zea!{lo}us !{for}",!Scroll
-	db "!{thi}s !{ma}d que!{st}. ",!End
+	db "!{thi}s !{ma}d que!{st}.",!End
 ;----------------------------------------
 .message_154:
 	db "By !{the} !{wa}y, !{the}!{re}!{s_}a h!{ear}t !{in}",!Line2
@@ -1199,10 +1196,10 @@ dialogue_table1:
 	db "Zzzzz!{Dots}",!End
 ;----------------------------------------
 .message_162:
-	db "(!{mu}mbl!{ing_}sleepily) T-!{tha}t's",!Line2
-	db "my s!{on}!{s_}ocar!{in}a! Th!{at_}!{me}!{an}s",!Line3
-	db "!{you} !{me}t !{hi}m! Wh!{er}e !{is} he? Is he",!WaitKey,!Scroll
-	db "!{all_}right?",!WaitKey,!Scroll
+	db "(!{mu}mbl!{ing_}sleepily) T-!{tha}t!{s_}my",!Line2
+	db "s!{on}!{s_}ocar!{in}a! Th!{at_}!{me}!{an}s !{you}",!Line3
+	db "!{me}t !{hi}m! Wh!{er}e !{is} he? Is he all",!WaitKey,!Scroll
+	db "right?",!WaitKey,!Scroll
 	db "!{Dots}I !{se}e. Ev!{en_}if !{you} wo!{nt_}tell",!Scroll
 	db "!{me}, I !{se}e !{the} !{tr}uth wr!{it}t!{en_}all",!Scroll
 	db "ov!{er_}!{you}r face.",!End
@@ -1293,7 +1290,7 @@ dialogue_table1:
 .message_178:
 	db "Ev!{er}y!{on}e !{has} !{be}!{en_}act!{in}g",!Line2
 	db "!{st}r!{an}ge!{ly_}s!{in}ce th!{at_}b!{is}hop",!Line3
-	db "Agh!{an}im !{sh}ow!{ed_}!{up}.",!WaitKey,!Scroll
+	db "Agahnim !{sh}ow!{ed_}!{up}.",!WaitKey,!Scroll
 	db "I w!{on}d!{er_}if I'll !{ev}!{ent}ual!{ly_}!{get}",!Scroll
 	db "affected!{Dots}",!End
 ;----------------------------------------
@@ -1351,8 +1348,8 @@ dialogue_table1:
 	db "!{mu}!{st} climb !{to} !{the} !{to}p !{of}",!WaitKey,!Scroll
 	db "Spectacle Ro!{ck}.",!WaitKey,!Scroll
 	db "And a l!{it}tle fur!{the}r, !{you} !{wi}ll",!Scroll
-	db "!{re}ach !{the} Tow!{er_}!{of} H!{er}a !{on}",!Scroll
-	db "!{the} summ!{it} !{of} Hebra Mount!{ain}.",!WaitKey,!Scroll
+	db "!{re}ach !{the} Tow!{er_}!{of} H!{er}a !{on} !{the}",!Scroll
+	db "summ!{it} !{of} Hebra Mount!{ain}.",!WaitKey,!Scroll
 	db "Plea!{se} !{pro}ce!{ed_}ca!{re}fully.",!End
 ;----------------------------------------
 .message_185:
@@ -1455,8 +1452,8 @@ dialogue_table1:
 ;----------------------------------------
 .message_198:
 	db !Window02
-	db "!{Name}, !{it} !{is} I, Sa!{has}rah!{la}",!Line2
-	db "!{the} eld!{er}. I !{have} !{so}!{me} advice.",!WaitKey,!Line3
+	db "!{Name}, !{it} !{is} I, Sa!{has}rah!{la} !{the}",!Line2
+	db "eld!{er}. I !{have} !{so}!{me} advice.",!WaitKey,!Line3
 	db "!{You} !{can_}gaze !{in}!{to} !{the} Magic",!Scroll
 	db "Mirr!{or} !{to} !{re}turn !{to} !{the}",!Scroll
 	db "!{en}!{tr}!{an}ce !{of} !{an}y dunge!{on}. Do",!WaitKey,!Scroll
@@ -1468,21 +1465,21 @@ dialogue_table1:
 	db "!{be}t!{we}!{en_}us.",!End
 ;----------------------------------------
 .message_200:
-	db "I caught a !{be}e!",!WaitKey,!Line2
-	db "Wh!{at_}!{sh}ould I !{do}?",!Line3
-	db "!{4_}> I'll put !{it} !{in} a !{bo}ttle",!Scroll
-	db "!{4_}!{3_}Let!{s_}!{se}t !{it} f!{re}e",!Choose,!End
+	db "!{You} caught a !{be}e!",!WaitKey,!Line2
+	db "Wh!{at_}!{wi}ll !{you} !{do}?",!Line3
+	db "!{4_}> Put !{it} !{in} a !{bo}ttle",!Scroll
+	db "!{4_}!{3_}Set !{it} f!{re}e",!Choose,!End
 ;----------------------------------------
 .message_201:
-	db "I caught a fairy!",!WaitKey,!Line2
-	db "Wh!{at_}!{sh}ould I !{do}?",!Line3
-	db "!{4_}> I'll put !{it} !{in} a !{bo}ttle",!Scroll
-	db "!{4_}!{3_}Let!{s_}!{se}t !{it} f!{re}e",!Choose,!End
+	db "!{You} caught a fairy!",!WaitKey,!Line2
+	db "Wh!{at_}!{wi}ll !{you} !{do}?",!Line3
+	db "!{4_}> Put !{it} !{in} a !{bo}ttle",!Scroll
+	db "!{4_}!{3_}Set !{it} f!{re}e",!Choose,!End
 ;----------------------------------------
 .message_202:
-	db "I !{do}!{nt_}!{have} !{an}y empty",!Line2
-	db "!{bo}ttles. Oh !{we}ll!{Dots} I guess I'll !{se}t",!Line3
-	db "!{it} f!{re}e.",!End
+	db "!{You} !{do}!{nt_}!{have} !{an}y empty",!Line2
+	db "!{bo}ttles. Oh !{we}ll!{Dots} Guess !{you}'ll",!Line3
+	db "!{have} !{to} !{se}t !{it} f!{re}e.",!End
 ;----------------------------------------
 .message_203:
 	db "!{You}r ti!{me} !{wa}s !{Number03}!{Number02} m!{in}utes !{and}",!Line2
@@ -1576,13 +1573,13 @@ dialogue_table1:
 	db "w!{or}k! Huff! Huff!",!End
 ;----------------------------------------
 .message_221:
-	db "R!{ight_}!{it} !{is}! We'll !{have} !{to} hold !{on}",!Line2
-	db "!{to} !{you}r sw!{or}d !{for} a b!{it}.",!End
+	db "R!{ight_}!{it} !{is}! We'll !{have} !{to} hold",!Line2
+	db "!{on} !{to} !{you}r sw!{or}d !{for} a b!{it}.",!End
 ;----------------------------------------
 .message_222:
 	db "!{You}r sw!{or}d!{s_}nice !{and}",!Line2
-	db "temp!{er}ed. Now hold !{it} !{up} !{to}",!Line3
-	db "!{the} sky!",!End
+	db "temp!{er}ed. Now hold !{it} !{up} !{to} !{the}",!Line3
+	db "sky!",!End
 ;----------------------------------------
 .message_223:
 	db "If my !{lo}!{st} partn!{er_}!{re}turns, !{we}",!Line2
@@ -1600,12 +1597,12 @@ dialogue_table1:
 ;----------------------------------------
 .message_225:
 	db "Ribb!{it}, ribb!{it}!{Dots} !{You}r !{for}m !{di}dn't",!Line2
-	db "ch!{an}ge! !{You}'!{re_}no !{or}!{di}nary",!Line3
-	db "guy, !{are_}!{you}?",!WaitKey,!Scroll
+	db "ch!{an}ge! !{You}'!{re_}no !{or}!{di}nary guy,",!Line3
+	db "!{are_}!{you}?",!WaitKey,!Scroll
 	db "I us!{ed_}!{to} live !{in} Kakariko",!Scroll
 	db "Vil!{la}ge, !{and_}I w!{on}d!{er_}how my",!Scroll
-	db "partn!{er_}!{is} !{do}!{ing_}!{the}!{re}",!WaitKey,!Scroll
-	db "w!{it}hout !{me}.",!WaitKey,!Scroll
+	db "partn!{er_}!{is} !{do}!{ing_}!{the}!{re} w!{it}hout",!WaitKey,!Scroll
+	db "!{me}.",!WaitKey,!Scroll
 	db "C!{an} !{you} !{do} !{me} a fav!{or}? Plea!{se}",!Scroll
 	db "take !{me} !{to} !{hi}m! I'm count!{ing_}!{on}",!Scroll
 	db "!{you}!{Dots}",!End
@@ -1656,8 +1653,8 @@ dialogue_table1:
 	db "ocar!{in}a !{an}ym!{or}e.",!WaitKey,!Scroll
 	db "!{You} !{sh}ould take !{it}. And if !{you}",!Scroll
 	db "v!{is}!{it} !{the} vil!{la}ge !{wh}!{er}e I lived,",!Scroll
-	db "!{ple}a!{se} !{give_}!{it} !{to} a sleepy",!WaitKey,!Scroll
-	db "old m!{an}.",!WaitKey,!Scroll
+	db "!{ple}a!{se} !{give_}!{it} !{to} a sleepy old",!WaitKey,!Scroll
+	db "m!{an}.",!WaitKey,!Scroll
 	db "!{Name}!{Dots} my s!{en}!{se}s !{are_}grow!{in}g",!Scroll
 	db "!{di}m!{Dots} Plea!{se} let !{me} h!{ear} !{the}",!Scroll
 	db "ocar!{in}a!{s_}!{mu}sic !{on}e l!{ast} ti!{me}!{Dots}",!End
@@ -1708,7 +1705,7 @@ dialogue_table1:
 ;----------------------------------------
 .message_241:
 	db !Position01,!Speed03
-	db "Emi-s!{hi}!{Dots} Emi-s!{hi}!{Dots}",!WaitKey,!Line2
+	db "Emi-s!{hi}!{Dots} emi-s!{hi}!{Dots}",!WaitKey,!Line2
 	db "Why !{not} jump !{in}!{to} !{the} !{we}ll n!{ear}",!Line3
 	db "!{the} sm!{it}hy?",!End
 ;----------------------------------------
@@ -1780,7 +1777,7 @@ dialogue_table1:
 ;----------------------------------------
 .message_253:
 	db !Position01,!Speed03
-	db "Emi-s!{hi}!{Dots} Emi-s!{hi}!{Dots}",!WaitKey,!Line2
+	db "Emi-s!{hi}!{Dots} emi-s!{hi}!{Dots}",!WaitKey,!Line2
 	db "!{You}'ll ne!{ed_}Silv!{er_}Arrows !{to}",!Line3
 	db "f!{in}!{is}h !{of}f G!{an}!{on}.",!End
 ;----------------------------------------
@@ -1888,8 +1885,8 @@ dialogue_table1:
 	db "!{thi}s !{to} !{an}y!{on}e!{Dots}",!End
 ;----------------------------------------
 .message_268:
-	db "All right. Br!{ing_}th!{at_}!{che}!{st}",!Line2
-	db "ov!{er_}h!{er}e.",!WaitKey,!Line3
+	db "All right. Br!{ing_}th!{at_}!{che}!{st} ov!{er}",!Line2
+	db "h!{er}e.",!WaitKey,!Line3
 	db "But s!{er}iously, !{be} su!{re_}!{to} keep",!Scroll
 	db "!{thi}s a !{se}c!{re}t.",!End
 ;----------------------------------------
@@ -1923,8 +1920,8 @@ dialogue_table1:
 .message_273:
 	db "!{Dots}!{Dots}Kekeke! Get !{wh}!{at_}!{you}",!Line2
 	db "!{des}!{er}ve! W!{it}h !{thi}s spell, !{you}r",!Line3
-	db "!{ma}gic c!{on}sumpti!{on} !{wi}ll !{be}",!WaitKey,!Scroll
-	db "cut !{in} !{ha}lf.",!WaitKey,!Scroll
+	db "!{ma}gic c!{on}sumpti!{on} !{wi}ll !{be} cut !{in}",!WaitKey,!Scroll
+	db "!{ha}lf.",!WaitKey,!Scroll
 	db "!{Dots}!{Dots}P!{re}tty cool, huh?",!WaitKey,!Scroll
 	db "!{Dots}!{Dots}It'll !{be} brutal !{fro}m h!{er}e !{on}",!Scroll
 	db "out, !{so} !{to}ugh!{en_}!{up}, !{or} el!{se}!",!WaitKey,!Scroll
@@ -1962,29 +1959,28 @@ dialogue_table1:
 	db "!{The} !{go}od k!{ing_}!{of} Hyrule !{wa}s",!Line2
 	db "elim!{in}!{at}!{ed_}through !{the}",!Line3
 	db "t!{re}a!{che}ry !{of} a my!{st}!{er}ious",!Wait02,!Scroll
-	db "b!{is}hop !{know}n as Agahnim,",!Scroll
-	db "!{wh}o !{ha}d !{be}!{en_}p!{lo}tt!{ing_}!{the}",!Scroll
-	db "!{wh}ole ti!{me} !{to} b!{re}ak !{the} !{se}al.",!Wait04,!Wait05,!End
+	db "b!{is}hop !{know}n as Agahnim, !{wh}o",!Scroll
+	db "!{ha}d !{be}!{en_}p!{lo}tt!{ing_}!{the} !{wh}ole",!Scroll
+	db "ti!{me} !{to} b!{re}ak !{the} !{se}al.",!Wait04,!Wait05,!End
 ;----------------------------------------
 .message_276:	; Intro sequence (3)
 	db !Window02,!Color07,!Speed03,!Line1
-	db "Agahnim m!{an}ipul!{at}!{ed_}!{the}",!Line2
-	db "c!{ast}le !{so}l!{di}!{er}s !{in}!{to} captur!{in}g",!Line3
-	db "!{ma}id!{en}s !{des}c!{en}d!{ed_}!{fro}m !{the}",!Wait02,!Scroll
-	db "S!{ev}!{en_}Sages. !{The}!{se} girls w!{er}e",!Scroll
-	db "th!{en_}sacrificed, !{on}e aft!{er}",!Scroll
-	db "!{an}oth!{er}.",!Wait04,!Wait05,!End
+	db "Agahnim m!{an}ipul!{at}!{ed_}!{the} c!{ast}le",!Line2
+	db "!{so}l!{di}!{er}s !{in}!{to} captur!{ing_}!{ma}id!{en}s",!Line3
+	db "!{des}c!{en}d!{ed_}!{fro}m !{the} S!{ev}!{en}",!Wait02,!Scroll
+	db "Sages. !{The}!{se} girls w!{er}e !{the}n",!Scroll
+	db "sacrificed, !{on}e aft!{er_}!{an}o!{the}r.",!Wait04,!Wait05,!End
 ;----------------------------------------
 .message_277:	; Intro sequence (4)
 	db !Window02,!Color07,!Speed03,!Line1
-	db "!{The} f!{at}eful hour !{wh}!{er}e",!Line2
-	db "Pr!{in}cess Zelda !{wi}ll !{be}",!Line3
-	db "sacrific!{ed_}!{is} draw!{ing_}n!{ear}.",!Wait03,!Wait05,!End
+	db "!{The} f!{at}eful hour !{wh}!{en_}Pr!{in}cess",!Line2
+	db "Zelda !{wi}ll !{be} sacrific!{ed_}!{is}",!Line3
+	db "draw!{ing_}n!{ear}.",!Wait03,!Wait05,!End
 ;----------------------------------------
 .message_278:
 	db "It !{se}ems !{to} !{be} !{lo}!{ck}!{ed_}tight.",!Line2
-	db "Guess I'll !{just} carry !{it} ar!{ound}",!Line3
-	db "!{for} now.",!End
+	db "Guess !{you}'ll !{just} carry !{it}",!Line3
+	db "ar!{ound} !{for} now.",!End
 ;----------------------------------------
 .message_279:
 	db "100 r!{up}ees !{for} 30 Bombs! 30",!Line2
@@ -2000,7 +1996,7 @@ dialogue_table1:
 	db "!{Tha}nk !{you} v!{er}y !{mu}ch.",!End
 ;----------------------------------------
 .message_282:
-	db "!{Tha}nk !{you} v!{er}y !{mu}ch.!{2_}!{You} c!{an}",!Line2
+	db "!{Tha}nk !{you} v!{er}y !{mu}ch. !{You} c!{an}",!Line2
 	db "!{se}t !{the} !{bo}mb by p!{re}ss!{ing_}A.",!Line3
 	db "D!{on}'t !{for}!{get} !{it}!",!End
 ;----------------------------------------
@@ -2060,7 +2056,7 @@ dialogue_table1:
 	db "!{The}!{re} !{is} a !{pro}phecy !{of} a G!{re}!{at}",!Scroll
 	db "C!{at}aclysm th!{at_}!{the} S!{ev}!{en}",!Scroll
 	db "Sages pass!{ed_}!{do}wn !{to} !{the}ir",!WaitKey,!Scroll
-	db "Hyli!{an} !{des}c!{en}d!{ent}s.",!WaitKey,!Scroll
+	db "Hyli!{an} !{des}c!{en}d!{an}ts.",!WaitKey,!Scroll
 	db "Part !{of} !{it} says, ""!{The} H!{er}o !{wi}ll",!Scroll
 	db "!{go} !{to} !{the} Des!{er}t !{of} My!{st}!{er}y,",!Scroll
 	db "hold!{ing_}!{the} To!{me} !{of} Mu!{do}ra.""",!WaitKey,!Scroll
@@ -2075,8 +2071,8 @@ dialogue_table1:
 .message_294:
 	db "W!{it}h !{all_}th!{re}e p!{en}d!{an}ts, !{you}",!Line2
 	db "!{have} !{pro}v!{en_}!{you}r!{se}lf !{to}",!Line3
-	db "pos!{se}ss w!{is}!{do}m, courage",!WaitKey,!Scroll
-	db "!{and} !{pow}!{er}.",!WaitKey,!Scroll
+	db "pos!{se}ss w!{is}!{do}m, courage !{and}",!WaitKey,!Scroll
+	db "!{pow}!{er}.",!WaitKey,!Scroll
 	db "If !{you} !{tr}u!{ly_}!{are_}courageous, !{go}",!Scroll
 	db "!{to} !{the} !{for}e!{st} !{and_}c!{la}im !{the}",!Scroll
 	db "sleep!{ing_}M!{ast}!{er_}Sw!{or}d as !{you}r",!WaitKey,!Scroll
@@ -2153,8 +2149,7 @@ dialogue_table1:
 	db "!{tr}!{an}s!{for}m!{ed_}!{thi}s w!{or}ld.",!WaitKey,!Scroll
 	db "He !{has} !{be}!{en_}p!{lo}tt!{ing_}!{to}",!Scroll
 	db "c!{on}qu!{er_}!{the} L!{ight_}W!{or}ld as",!Scroll
-	db "!{so}!{on} as he g!{ain}s !{en}ough",!WaitKey,!Scroll
-	db "!{pow}!{er}.",!WaitKey,!Scroll
+	db "!{so}!{on} as he g!{ain}s !{en}ough !{pow}!{er}.",!WaitKey,!Scroll
 	db "G!{an}!{on} us!{ed_}us s!{ev}!{en_}!{ma}id!{en}s",!Scroll
 	db "as !{the} key !{to} b!{re}ak!{ing_}!{the}",!Scroll
 	db "!{se}al, !{for} !{we} !{in}h!{er}!{it}!{ed_}!{the}",!WaitKey,!Scroll
@@ -2194,14 +2189,14 @@ dialogue_table1:
 	db "Our !{on}!{ly_}!{ble}ss!{ing_}!{is} th!{at_}he",!Scroll
 	db "n!{ev}!{er_}l!{ear}n!{ed_}how !{to} !{re}turn !{to}",!Scroll
 	db "!{the} L!{ight_}W!{or}ld.",!WaitKey,!Scroll
-	db "Wa!{it}! !{You} pos!{se}ss a Magical",!Scroll
+	db "Wa!{it}! !{You} pos!{se}ss a Magic",!Scroll
 	db "Mirr!{or} th!{at_}!{on}!{ly_}!{the} H!{er}o c!{an}",!Scroll
 	db "u!{se}, !{do} !{you} !{not}?",!WaitKey,!Scroll
 	db "!{The}!{re} !{are_}oth!{er_}p!{or}tals like",!Scroll
 	db "!{the} !{on}e !{on} Hebra Mount!{ain}. If",!Scroll
-	db "!{you} u!{se} tho!{se} a!{lo}ng w!{it}h",!WaitKey,!Scroll
-	db "!{the} mirr!{or} !{to} !{tr}avel !{be}t!{we}!{en}",!Scroll
-	db "!{the} two w!{or}lds, !{you} !{can_}su!{re}ly",!Scroll
+	db "!{you} u!{se} tho!{se} a!{lo}ng w!{it}h !{the}",!WaitKey,!Scroll
+	db "mirr!{or} !{to} !{tr}avel !{be}t!{we}!{en_}!{the}",!Scroll
+	db "two w!{or}lds, !{you} !{can_}su!{re}ly",!Scroll
 	db "!{re}ach !{the} oth!{er_}!{ev}il m!{on}!{st}!{er}s",!WaitKey,!Scroll
 	db "th!{at_}lurk !{in} !{the} Dark W!{or}ld.",!WaitKey,!Scroll
 	db "I'm pray!{ing_}!{you}'ll !{be} !{the} !{on}e !{to}",!Scroll
@@ -2217,15 +2212,14 @@ dialogue_table1:
 	db "!{the} G!{re}!{at_}C!{at}aclysm? !{Thi}s !{is}",!Scroll
 	db "how I h!{ear}d !{it}.",!WaitKey,!Scroll
 	db "If a p!{er}s!{on} w!{it}h !{an} !{ev}il h!{ear}t",!Scroll
-	db "obt!{ain}s !{the} Tri!{for}ce, a H!{er}o",!Scroll
-	db "!{is} !{des}t!{in}!{ed_}!{to} app!{ear}.",!WaitKey,!Scroll
-	db "Th!{at_}h!{er}o a!{lo}ne !{wi}ll face",!Scroll
-	db "!{the} !{on}e !{wh}o !{se}t !{of}f",!Scroll
-	db "!{the}!{se} !{des}!{tr}uctive !{ev}!{ent}s.",!WaitKey,!Scroll
-	db "Should !{the} H!{er}o fail, !{the}",!Scroll
-	db "!{ent}i!{re_}w!{or}ld !{wi}ll f!{all_}und!{er_}!{the}",!Scroll
-	db "!{sh}roud !{of} !{the} adv!{er}sary!{s_}!{ev}il",!WaitKey,!Scroll
-	db "h!{ear}t.",!WaitKey,!Scroll
+	db "obt!{ain}s !{the} Tri!{for}ce, a H!{er}o !{is}",!Scroll
+	db "!{des}t!{in}!{ed_}!{to} app!{ear}.",!WaitKey,!Scroll
+	db "Th!{at_}H!{er}o a!{lo}ne !{wi}ll face !{the}",!Scroll
+	db "!{on}e !{wh}o !{se}t !{of}f !{the}!{se}",!Scroll
+	db "!{des}!{tr}uctive !{ev}!{ent}s.",!WaitKey,!Scroll
+	db "Should !{the} H!{er}o fail, !{the} !{ent}i!{re}",!Scroll
+	db "w!{or}ld !{wi}ll f!{all_}und!{er_}!{the} !{sh}roud",!Scroll
+	db "!{of} !{the} adv!{er}sary!{s_}!{ev}il h!{ear}t.",!WaitKey,!Scroll
 	db "On!{ly_}!{on}e !{des}c!{en}d!{ed_}!{fro}m !{the}",!Scroll
 	db "Knights K!{in}sm!{en_}!{wh}o !{pro}tected",!Scroll
 	db "!{the} Hyli!{an} royal fami!{ly_}c!{an}",!WaitKey,!Scroll
@@ -2250,8 +2244,8 @@ dialogue_table1:
 	db "b!{at}tle!{Dots}",!WaitKey,!Scroll
 	db "!{You} !{ma}y !{just} !{be} !{the} v!{er}y l!{ast}",!Scroll
 	db "!{of} !{the}ir !{des}c!{en}d!{an}ts.",!WaitKey,!Scroll
-	db "How !{in}c!{re}!{di}!{ble} !{it} !{is} !{for} !{the}",!Scroll
-	db "l!{ast} !{of} !{the}ir b!{lo}odl!{in}e !{to}",!Scroll
+	db "How !{in}c!{re}!{di}!{ble} !{it} !{is} !{for} !{the} l!{ast}",!Scroll
+	db "!{of} !{the}ir b!{lo}odl!{in}e !{to}",!Scroll
 	db "pot!{ent}ial!{ly_}!{be}!{com}e !{the} H!{er}o!",!WaitKey,!Scroll
 	db "I'm c!{er}t!{ain} th!{at_}!{you} !{have} !{wh}!{at}",!Scroll
 	db "!{it} takes !{to} defe!{at_}G!{an}!{on}!",!End
@@ -2272,16 +2266,16 @@ dialogue_table1:
 	db "If !{sh}own !{the} !{pow}!{er_}!{of} courage",!Scroll
 	db "th!{at_}!{the} knights !{on}ce",!Scroll
 	db "pos!{se}s!{se}d, !{the} w!{is}!{do}m pas!{se}d",!WaitKey,!Scroll
-	db "!{do}wn !{to} us by !{the} S!{ev}!{en}",!Scroll
-	db "Sages !{wi}ll grow !{st}r!{on}g!{er}!",!WaitKey,!Scroll
+	db "!{do}wn !{to} us by !{the} S!{ev}!{en_}Sages",!Scroll
+	db "!{wi}ll grow !{st}r!{on}g!{er}!",!WaitKey,!Scroll
 	db "On!{ly_}a !{sh}!{or}t ti!{me} !{re}m!{ain}s until",!Scroll
 	db "!{the} passage l!{in}k!{ing_}!{the} two",!Scroll
 	db "w!{or}lds !{at_}!{the} c!{ast}le op!{en}s",!WaitKey,!Scroll
 	db "!{com}!{ple}tely.",!WaitKey,!Scroll
 	db "If !{you} defe!{at_}G!{an}!{on}, !{the} Dark",!Scroll
-	db "W!{or}ld !{wi}ll v!{an}!{is}h a!{lo}ng w!{it}h",!Scroll
-	db "!{hi}m, !{and_}!{the} Tri!{for}ce !{wi}ll a!{wa}!{it}",!WaitKey,!Scroll
-	db "a new m!{ast}!{er}.",!WaitKey,!Scroll
+	db "W!{or}ld !{wi}ll v!{an}!{is}h a!{lo}ng w!{it}h !{hi}m,",!Scroll
+	db "!{and_}!{the} Tri!{for}ce !{wi}ll a!{wa}!{it} a",!WaitKey,!Scroll
+	db "new m!{ast}!{er}.",!WaitKey,!Scroll
 	db "!{Name}, I !{be}li!{ev}e !{in} !{you}. D!{on}'t",!Scroll
 	db "!{ev}!{er_}!{give_}!{up}.",!End
 ;----------------------------------------
@@ -2296,8 +2290,8 @@ dialogue_table1:
 	db "a!{lo}ne. He need!{ed_}!{the} !{pow}!{er}s !{we}",!Scroll
 	db "!{in}h!{er}!{it}ed.",!WaitKey,!Scroll
 	db "And !{so}, us!{ing_}!{the} b!{is}hop",!Scroll
-	db "Agahnim as !{hi}s pawn, he d!{re}w",!Scroll
-	db "us !{in}!{to} !{the} Dark W!{or}ld.",!WaitKey,!Scroll
+	db "Agahnim as !{hi}s pawn, he d!{re}w us",!Scroll
+	db "!{in}!{to} !{the} Dark W!{or}ld.",!WaitKey,!Scroll
 	db "Once !{we} f!{in}!{is}h!{ed_}b!{re}ak!{ing_}!{the}",!Scroll
 	db "!{se}al, !{we} w!{er}e no !{lo}ng!{er_}!{of} !{an}y",!Scroll
 	db "u!{se}, !{so} he !{tr}app!{ed_}us !{in} !{the}!{se}",!WaitKey,!Scroll
@@ -2415,8 +2409,8 @@ dialogue_table1:
 	db "Urggh!{Dots} Ju!{st} as I suspect!{ed_}!{of}",!Line2
 	db "!{the} ""H!{er}o.""",!WaitKey,!Line3
 	db "But !{thi}s !{is} !{not} !{the} !{en}d. I'll",!Scroll
-	db "draw !{you} w!{it}h !{me} !{in}!{to} !{the}",!Scroll
-	db "Dark W!{or}ld!",!End
+	db "draw !{you} w!{it}h !{me} !{in}!{to} !{the} Dark",!Scroll
+	db "W!{or}ld!",!End
 ;----------------------------------------
 .message_321:
 	db "Mua!{ha}!{ha}!{ha}! !{You} !{have} !{do}ne !{we}ll",!Line2
@@ -2436,11 +2430,11 @@ dialogue_table1:
 ;----------------------------------------
 .message_323:	; Flippers cost
 	db "Oh yeah? !{You} c!{an}'t !{just} !{have}",!Line2
-	db "!{it} !{for} f!{re}e. How a!{bo}ut I !{se}ll",!Line3
-	db "!{it} !{for} 500 r!{up}ees?",!WaitKey,!Scroll
+	db "!{it} !{for} f!{re}e. How a!{bo}ut I !{se}ll !{it}",!Line3
+	db "!{for} 500 r!{up}ees?",!WaitKey,!Scroll
 	db "Wh!{at_}!{do} !{you} say?",!Scroll
 	db "!{4_}> H!{er}e!{s_}!{the} r!{up}ees",!Scroll
-	db "!{4_}!{3_}N!{ev}!{er}m!{in}d",!Choose,!End
+	db "!{4_}!{3_}N!{ev}!{er_}m!{in}d",!Choose,!End
 ;----------------------------------------
 .message_324:
 	db "Wa!{ha}!{ha}! Right, h!{er}e!{s_}!{the}",!Line2
@@ -2468,8 +2462,8 @@ dialogue_table1:
 	db "su!{re_}!{you} keep !{it} a !{se}c!{re}t !{fro}m",!WaitKey,!Scroll
 	db "!{the} !{ba}d guys!",!WaitKey,!Scroll
 	db "He!{s_}!{hi}d!{ing_}n!{ear} a tem!{ple} e!{ast}",!Scroll
-	db "!{of} !{the} c!{ast}le. Look, I'll !{ma}rk",!Scroll
-	db "!{it} !{on} !{you}r !{ma}p. H!{er}e !{you} !{go}!",!Sound2D,!End
+	db "!{of} !{the} c!{ast}le. Look, I'll !{ma}rk !{it}",!Scroll
+	db "!{on} !{you}r !{ma}p. H!{er}e !{you} !{go}!",!Sound2D,!End
 ;----------------------------------------
 .message_328:
 	db "Did !{you} !{me}et !{the} eld!{er}? Once",!Line2
@@ -2497,10 +2491,10 @@ dialogue_table1:
 	db "!{and_}c!{la}im !{the} Gold!{en_}Pow!{er}.",!WaitKey,!Scroll
 	db "Me!{an}w!{hi}le, I'll !{be} !{wa}!{it}!{in}g",!Scroll
 	db "p!{at}i!{ent}!{ly_}!{in} !{thi}s !{for}m.",!WaitKey,!Scroll
-	db "But how m!{is}c!{hi}!{ev}ous !{it} !{wa}s",!Scroll
-	db "!{of} !{thi}s !{re}alm!{s_}!{or}ig!{in}al",!Scroll
-	db "!{in}!{ha}b!{it}!{an}ts !{to} leave !{the} Gold!{en}",!WaitKey,!Scroll
-	db "Pow!{er_}!{be}!{hi}nd.",!WaitKey,!Scroll
+	db "But how m!{is}c!{hi}!{ev}ous !{it} !{wa}s !{of}",!Scroll
+	db "!{thi}s !{re}alm!{s_}!{or}ig!{in}al !{in}!{ha}b!{it}!{an}ts",!Scroll
+	db "!{to} leave !{the} Gold!{en_}Pow!{er}",!WaitKey,!Scroll
+	db "!{be}!{hi}nd.",!WaitKey,!Scroll
 	db "Or !{to} c!{all_}!{it} by !{it}s !{tr}ue na!{me},",!Scroll
 	db "!{the} Tri!{for}ce!{Dots}",!End
 ;----------------------------------------
@@ -2559,26 +2553,26 @@ dialogue_table1:
 	db "!{to}day !{is}!{Dots}",!End
 ;----------------------------------------
 .message_341:
-	db "I f!{ound} a Piece !{of} H!{ear}t!",!Line2
+	db "!{You} f!{ound} a Piece !{of} H!{ear}t!",!Line2
 	db "!{4_}!{4_}!{4_}!{4_} ",!1HeartL,!1HeartR,!End
 ;----------------------------------------
 .message_342:
-	db "I f!{ound} a Piece !{of} H!{ear}t!",!Line2
+	db "!{You} f!{ound} a Piece !{of} H!{ear}t!",!Line2
 	db "!{4_}!{4_}!{4_}!{4_} ",!2HeartL,!1HeartR,!End
 ;----------------------------------------
 .message_343:
-	db "I f!{ound} a Piece !{of} H!{ear}t!",!Line2
+	db "!{You} f!{ound} a Piece !{of} H!{ear}t!",!Line2
 	db "!{4_}!{4_}!{4_}!{4_} ",!3HeartL,!3HeartR,!End
 ;----------------------------------------
 .message_344:
-	db "I f!{ound} a Piece !{of} H!{ear}t!",!Line2
+	db "!{You} f!{ound} a Piece !{of} H!{ear}t!",!Line2
 	db "!{4_}!{4_}!{4_}!{4_} ",!4HeartL,!4HeartR,!Line3
-	db "My h!{ear}t l!{ev}el !{in}c!{re}a!{se}d!",!End
+	db "!{You}r h!{ear}t l!{ev}el !{in}c!{re}a!{se}d!",!End
 ;----------------------------------------
 .message_345:
-	db "I f!{ound} a H!{ear}t C!{on}t!{ain}!{er}!",!Line2
+	db "!{You} f!{ound} a H!{ear}t C!{on}t!{ain}!{er}!",!Line2
 	db "!{4_}!{4_}!{4_}!{4_} ",!4HeartL,!4HeartR,!Line3
-	db "My h!{ear}t l!{ev}el !{in}c!{re}a!{se}d!",!End
+	db "!{You}r h!{ear}t l!{ev}el !{in}c!{re}a!{se}d!",!End
 ;----------------------------------------
 .message_346:
 	db "W!{ear}y !{tr}avel!{er}, !{com}e !{and_}let",!Line2
@@ -2592,10 +2586,10 @@ dialogue_table1:
 	db "Looks like !{you}'ve turn!{ed_}!{in}!{to} a",!Line3
 	db "bunny, !{ha}v!{en}'t !{you}?",!WaitKey,!Scroll
 	db "!{Thi}s w!{or}ld !{and_}our w!{or}ld might",!Scroll
-	db "!{lo}ok simi!{la}r, but !{the}y a!{re}",!Scroll
-	db "!{re}al!{ly_}qu!{it}e !{di}ff!{er}!{ent}!",!WaitKey,!Scroll
+	db "!{lo}ok simi!{la}r, but !{the}y !{are_}!{re}ally",!Scroll
+	db "qu!{it}e !{di}ff!{er}!{ent}!",!WaitKey,!Scroll
 	db "Who!{ev}!{er} !{com}es h!{er}e ch!{an}ges !{to}",!Scroll
-	db "a !{di}ff!{er}!{ent} !{for}m !{re}flect!{ing_}",!Scroll
+	db "a !{di}ff!{er}!{ent} !{for}m !{re}flect!{in}g",!Scroll
 	db "!{the}ir h!{ear}t. I'm al!{wa}ys",!WaitKey,!Scroll
 	db "!{bo}unc!{ing_}!{fro}m !{on}e !{thin}g !{to}",!Scroll
 	db "!{an}oth!{er}, !{so} I turn!{ed_}!{in}!{to} a !{ba}ll!",!WaitKey,!Scroll
