@@ -32,3 +32,6 @@
 
 ; Remove the low health beeping
 ;incsrc code/optional/remove_low_health_beep.asm
+
+; Restore the original Ice Palace layout (rooms 09E and 0BE), undoing the GBA-style changes
+;incsrc code/optional/original_ice_palace.asm
