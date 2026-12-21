@@ -1,15 +1,16 @@
 ;*****************************************************************
 ;	Bush funnel
 ;
-; Link slides around the edge of a bush or pot instead of stopping, or
-; bouncing off it during a Pegasus Boots dash.
+; During a Pegasus Boots dash, Link slides around the edge of a bush
+; or pot instead of bouncing off it. Walking is unchanged.
 ;
 ; Link probes three points ahead of him when he moves: both edges
 ; and the centre of his body. Vanilla only slides him around a
 ; corner when he overlaps the obstacle by less than 8 pixels;
 ; at 8 pixels or more he stops, or bonks if dashing.
 ;
-; With this patch, whenever only bushes or pots block him and his
+; With this patch, whenever Link is dashing, only bushes or pots
+; block him and his
 ; path is not blocked on both sides, he slides toward the free side
 ; (the closest way around). If only his centre is blocked, he takes
 ; the side nearest to him, and Link's right when he is exactly
@@ -145,9 +146,11 @@ BushFunnel_Decide:
 
 BushFunnel_Allowed:
 ; Carry set when Link should slide: not moving diagonally, blocked on
-; one side and/or the centre only, and only by bushes or pots.
+; one side and/or the centre only, only by bushes or pots, and only
+; while dashing ($0372).
 ; The tile handler for bushes (types $50/$51) sets bits 4-6 of $02EF
 ; for the probes that hit one ($07DE92); the probe start clears it.
+	lda.l $7E0372 : beq .no		; Dashing only
 	lda $6A : bne .no
 	lda $0E : and #$07 : beq .no
 	cmp #$05 : beq .no

@@ -61,7 +61,7 @@ NOTE: You DO NOT need to patch Redux first in order to apply this hack. You can 
 * Sword beam power follows the sword: the Master Sword beam is as in the original game, and the Tempered and Golden Sword beams hit harder.
 * Items can be used while standing in a doorway, which the original game did not allow.
 * Link can walk through doorways while carrying a pot, bush or Cane of Somaria block. The object stays in his hands through doors inside the same room, and is dropped when he enters a different room.
-* Link slides around the edges of bushes and pots instead of stopping against them, or bonking off them during a Pegasus Boots dash.
+* During a Pegasus Boots dash, Link slides around the edges of bushes and pots instead of bonking off them. Walking into them works as before.
 * The Bully and the Ball Guy in the Dark World are now solid, and talk when you press A next to them instead of whenever Link touches them.
 * MSU-1 playback included
 * Change Link’s hair and hat to closely match his original artwork.
