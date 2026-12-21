@@ -24,6 +24,9 @@
 ; Restore the original Bomb & Arrows minimum and maximum amounts
 ;incsrc code/optional/original_bomb-arrow_amounts.asm
 
+; Restore the original flashing, undoing the softer Virtual Console flashes (photosensitivity warning)
+;incsrc code/optional/original_flashing.asm
+
 ; Restore original pink hair for Link
 ;incsrc code/optional/original_pink_hair.asm
 

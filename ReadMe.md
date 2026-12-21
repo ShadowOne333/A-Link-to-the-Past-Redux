@@ -55,7 +55,8 @@ NOTE: You DO NOT need to patch Redux first in order to apply this hack. You can 
 * Max consumables for Bombs and Arrows are now 60 for Bombs and 99 for Arrows (v7.0 and onwards)
 * Permanent Shovel, as well as being able to dig up items with it in the overworld (by PowerPanda)
 * Skip the Title Screen sequence by pressing Start, you no longer have to wait until the Triforce and title screen finish their animation (by PowerPanda)
-* Virtual Console's flashing and colour modifications have been disassembled and ported over, so people with photosensitivity can enjoy the game without much risk.
+* Virtual Console's flashing and colour modifications have been disassembled and ported over, so people with photosensitivity can enjoy the game without much risk. The "Original Flashing" optional patch restores the flashing of the original game.
+* Ether's lightning shows the hidden walkway in the dark Ganon's Tower rooms again (rooms 09C and 09D in ZScream). The softer Virtual Console flash had left it invisible. Now each flash shows the walkway in the same colours a lit torch gives it, without making the flash any brighter.
 * More bugfixes, additional to those found in A Link to the Past DX (Some SFXs not triggering, Fairy restores 8 hearts, fixed Pendant drop position, Dark World spawn fix, Whirl fix, Cane of Somaria fix, etc.)
 * Sword beam power follows the sword: the Master Sword beam is as in the original game, and the Tempered and Golden Sword beams hit harder.
 * Items can be used while standing in a doorway, which the original game did not allow.
@@ -139,19 +140,24 @@ Please refer to the [A Link to the Past DX](https://www.romhacking.net/hacks/223
 9. **Original Bomb-Arrows Amounts:**
 	This patch reverts Link default Bombs & Arrows minimum and maximum amounts to be those of the original ALttP, those being 10 to 50 for Bombs, and 30 to 70 for Arrows. 
 
-10. **Original Ice Palace:**
+10. **Original Flashing:**
+	Redux uses the softer flashing of the Virtual Console release. This patch restores the flashing of the original ALttP: Ether's fast, strong lightning flashes, the full intensity title screen tints, and three dungeon colours that the Virtual Console release changed. The strong Ether flash shows the hidden walkway in the dark Ganon's Tower rooms by itself, as it did originally.
+
+	**WARNING:** The original flashes are strong and fast. Do NOT use this patch if you or anyone watching is sensitive to flashing lights.
+
+11. **Original Ice Palace:**
 	Redux changes two rooms of the Ice Palace (rooms 09E and 0BE in ZScream) to resemble the GBA version. This patch puts both rooms back the way they are in the original ALttP, including the original puzzle: push the block into the hole, then follow it down to the room below. It also puts back the two recovery hearts hidden under pots in room 09F, which Redux had removed. Every other map change in Redux stays, and so do the fixes for Kholdstare.
 
-11. **Original Pink Hair Link:**
+12. **Original Pink Hair Link:**
 	These patches revert Link's new blonde hair to the original pink hair he had.
 
-12. **Remove Low Health Beep:**
+13. **Remove Low Health Beep:**
 	Completely remove the constant beeping that plays when you’re low on hearts. 
 
-13. **Start at Full Hearts (by PowerPanda):**
+14. **Start at Full Hearts (by PowerPanda):**
 	Applying this patch will make you start your game at full hearts every time you load your game.
 
-14. **Triforce of the Gods Subtitle):**
+15. **Triforce of the Gods Subtitle):**
 	Using this will change the subtitle in the title screen from "A LINK TO THE PAST" to match the original Japanese subtitle of "TRIFORCE OF THE GODS".
 
 
