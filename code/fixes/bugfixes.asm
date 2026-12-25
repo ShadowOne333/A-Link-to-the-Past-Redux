@@ -40,8 +40,11 @@ org $01CBAC	; 0x00CBAC
 ;----------------------------------------
 ; Modify the power of the Sword-Beam:
 
-org $06EC8A	; 0x036C8A
-	db $02		; Make beam damage equal to Master Sword
+; The beam no longer uses a fixed power: gameplay/beam_scaling.asm makes it
+; follow the sword level (Master $01, Tempered $02, Golden $03) and ignores
+; this table entry.
+;org $06EC8A	; 0x036C8A
+	;db $02		; Make beam damage equal to Master Sword
 
 ; $01 = Default
 ; $02 = Sword-2 power
