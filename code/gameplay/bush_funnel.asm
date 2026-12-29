@@ -35,7 +35,7 @@
 ++
 	jsr $C229		; Move Link's X by $00
 	jmp $D485
-warnpc $07BE6B|!rombank
+assert pc() <= $07BE6B|!rombank
 %fseek($07BE6B)
 BushFunnel_VDone:
 
@@ -56,7 +56,7 @@ BushFunnel_VDone:
 ++
 	jsr $CBC9		; Move Link's Y by $00
 	jmp $D485
-warnpc $07C8A5|!rombank
+assert pc() <= $07C8A5|!rombank
 %fseek($07C8A5)
 BushFunnel_HDone:
 
