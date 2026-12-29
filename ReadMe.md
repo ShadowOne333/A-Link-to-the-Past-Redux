@@ -42,6 +42,8 @@ https://github.com/ShadowOne333/A-Link-to-the-Past-Redux
 Additionally, and thanks to the incredible and in-depth work of the guys at Translation Quest (Chicken Knife, nejimakipiyo and Dattebayo), the entirety of the Zelda 3 script has been reworked to be more in-line with the original Japanese script.
 
 Names, locations, items, religious references, all that is changed to make the script a much richer and refined product.
+
+Retranslation Redux also swaps two pendants so they match their names: the Desert Palace gives the red Pendant of Power, and the Tower of Hera gives the blue Pendant of Wisdom. Saves made before this change keep their progress.
 NOTE: You DO NOT need to patch Redux first in order to apply this hack. You can apply this by its own over a vanilla/clean ALttP ROM, and then whatever optional patches the user might desire.
 
 -------------------
@@ -53,8 +55,14 @@ NOTE: You DO NOT need to patch Redux first in order to apply this hack. You can 
 * Max consumables for Bombs and Arrows are now 60 for Bombs and 99 for Arrows (v7.0 and onwards)
 * Permanent Shovel, as well as being able to dig up items with it in the overworld (by PowerPanda)
 * Skip the Title Screen sequence by pressing Start, you no longer have to wait until the Triforce and title screen finish their animation (by PowerPanda)
-* Virtual Console's flashing and colour modifications have been disassembled and ported over, so people with photosensitivity can enjoy the game without much risk.
-* More bugfixes, additional to those found in A Link to the Past DX (Some SFXs not triggering, Fairy restores 8 hearts, fixed Pendant drop position, Sword beam equal in damage to Master Sword, Dark World spawn fix, Whirl fix, Cane of Somaria fix, etc.)
+* Virtual Console's flashing and colour modifications have been disassembled and ported over, so people with photosensitivity can enjoy the game without much risk. The "Original Flashing" optional patch restores the flashing of the original game.
+* Ether's lightning shows the hidden walkway in the dark Ganon's Tower rooms again (rooms 09C and 09D in ZScream). The softer Virtual Console flash had left it invisible. Now each flash shows the walkway in the same colours a lit torch gives it, without making the flash any brighter.
+* More bugfixes, additional to those found in A Link to the Past DX (Some SFXs not triggering, Fairy restores 8 hearts, fixed Pendant drop position, Dark World spawn fix, Whirl fix, Cane of Somaria fix, etc.)
+* Sword beam power follows the sword: the Master Sword beam is as in the original game, and the Tempered and Golden Sword beams hit harder.
+* Items can be used while standing in a doorway, which the original game did not allow.
+* Link can walk through doorways while carrying a pot, bush or Cane of Somaria block. The object stays in his hands through doors inside the same room, and is dropped when he enters a different room.
+* During a Pegasus Boots dash, Link slides around the edges of bushes and pots instead of bonking off them. Walking into them works as before.
+* The Bully and the Ball Guy in the Dark World are now solid, and talk when you press A next to them instead of whenever Link touches them.
 * MSU-1 playback included
 * Change Link’s hair and hat to closely match his original artwork.
 * Change Agahnim colours to match the original red robe and blue skin artwork.
@@ -67,7 +75,7 @@ NOTE: You DO NOT need to patch Redux first in order to apply this hack. You can 
 * Change all the references of the “Wise Men” to “Sages”, Medicines to "Potions", Blue Pendant is now Wisdom while Red one is Power, and many other text and graphical changes to fit in line with the rest of the series.
 * King of Hyrule now has a red outfit instead of green to match the rest of the franchise’s Kings of Hyrule (Like Daphnes Nohansen Hyrule from WW). For v5.0, the palette being shared between green soldiers and King of Hyrule has been fixed. Thanks to Conn for this! 
 
-* Ice Palace now resembles the GBA version with a new layout. In v2.0 this room layout was fixed to have 3 movable blocks in the new section. There was one movable block unused in one other Dungeon layout found in Room 019 of ZScream (why was it there?). The modified rooms are 09E and 0BE in ZScream (room 0CE doesn't need changes, the status pull lever is used to re-open the door).
+* Ice Palace now resembles the GBA version with a new layout. In v2.0 this room layout was fixed to have 3 movable blocks in the new section. There was one movable block unused in one other Dungeon layout found in Room 019 of ZScream (why was it there?). The modified rooms are 09E and 0BE in ZScream (room 0CE doesn't need changes, the status pull lever is used to re-open the door). The "Original Ice Palace" optional patch restores the original layout of both rooms.
 
 * Uncensored changes have been included too, as well as restoring some unused content. These changes focus on restoring censored content from A Link to the Past (J) and unused content for both ROMs (U and J). Some of the new content includes (Room values are in Hex for ZScream, convert to decimal for Hyrule Magic):
 
@@ -132,16 +140,24 @@ Please refer to the [A Link to the Past DX](https://www.romhacking.net/hacks/223
 9. **Original Bomb-Arrows Amounts:**
 	This patch reverts Link default Bombs & Arrows minimum and maximum amounts to be those of the original ALttP, those being 10 to 50 for Bombs, and 30 to 70 for Arrows. 
 
-10. **Original Pink Hair Link:**
+10. **Original Flashing:**
+	Redux uses the softer flashing of the Virtual Console release. This patch restores the flashing of the original ALttP: Ether's fast, strong lightning flashes, the full intensity title screen tints, and three dungeon colours that the Virtual Console release changed. The strong Ether flash shows the hidden walkway in the dark Ganon's Tower rooms by itself, as it did originally.
+
+	**WARNING:** The original flashes are strong and fast. Do NOT use this patch if you or anyone watching is sensitive to flashing lights.
+
+11. **Original Ice Palace:**
+	Redux changes two rooms of the Ice Palace (rooms 09E and 0BE in ZScream) to resemble the GBA version. This patch puts both rooms back the way they are in the original ALttP, including the original puzzle: push the block into the hole, then follow it down to the room below. It also puts back the two recovery hearts hidden under pots in room 09F, which Redux had removed. Every other map change in Redux stays, and so do the fixes for Kholdstare.
+
+12. **Original Pink Hair Link:**
 	These patches revert Link's new blonde hair to the original pink hair he had.
 
-11. **Remove Low Health Beep:**
+13. **Remove Low Health Beep:**
 	Completely remove the constant beeping that plays when you’re low on hearts. 
 
-12. **Start at Full Hearts (by PowerPanda):**
+14. **Start at Full Hearts (by PowerPanda):**
 	Applying this patch will make you start your game at full hearts every time you load your game.
 
-13. **Triforce of the Gods Subtitle):**
+15. **Triforce of the Gods Subtitle):**
 	Using this will change the subtitle in the title screen from "A LINK TO THE PAST" to match the original Japanese subtitle of "TRIFORCE OF THE GODS".
 
 

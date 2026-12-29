@@ -6,3 +6,6 @@ rom/*.sfc
 # Ignore certain IPS and TXT files
 code/fixes/*.txt
 code/fixes/*.ips
+
+# Visual Studio cache
+.vs/

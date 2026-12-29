@@ -34,7 +34,7 @@
 !Number02 = """,$6C,$02,"""	; 2
 !Number03 = """,$6C,$03,"""	; 3
 !Position00 = $6D,$00	; Triforce and Save menus
-!Position01 = $6D,$00	; Sahasrahla messages and maidens
+!Position01 = $6D,$01	; Sahasrahla messages and maidens
 !ScrollSpd00 = $6E,$00	; Used only for the introduction/story text
 !SelChng = $6F
 !70 = $70		; Choose1?

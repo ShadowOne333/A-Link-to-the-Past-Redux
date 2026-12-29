@@ -85,6 +85,10 @@ incsrc gameplay/misc.asm	; Miscellaneous gameplay changes
 incsrc layouts/mountain_caves_fix.asm	; Fix the order of a couple of caves in West Death Mountain
 incsrc layouts/ocarina_warp.asm	; Change Ocarina Warp #1 location in overworld map
 incsrc gameplay/shovel_treasures.asm	; Make items appear when digging with the shovel (by PowerPanda)
+incsrc gameplay/bush_funnel.asm	; Slide around the edges of bushes instead of stopping or bonking
+incsrc gameplay/beam_scaling.asm	; Sword beam power follows the sword level
+incsrc gameplay/bully_talk.asm	; Bully and Ball Guy talk on an A press instead of on contact
+incsrc gameplay/doorways.asm	; Use items in doorways and carry objects through them
 
 ;****************************************
 ;	Map changes
@@ -110,6 +114,9 @@ if !retranslation == 0
 elseif !retranslation == 1
     ; Retranslation script
     incsrc code/text/retranslation/retranslation_main.asm
+
+    ; Retranslation only: Desert Palace gives the red Pendant of Power, Tower of Hera the blue Pendant of Wisdom
+    incsrc gameplay/pendant_order.asm
 
 endif
 

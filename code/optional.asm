@@ -24,6 +24,9 @@
 ; Restore the original Bomb & Arrows minimum and maximum amounts
 ;incsrc code/optional/original_bomb-arrow_amounts.asm
 
+; Restore the original flashing, undoing the softer Virtual Console flashes (photosensitivity warning)
+;incsrc code/optional/original_flashing.asm
+
 ; Restore original pink hair for Link
 ;incsrc code/optional/original_pink_hair.asm
 
@@ -32,3 +35,6 @@
 
 ; Remove the low health beeping
 ;incsrc code/optional/remove_low_health_beep.asm
+
+; Restore the original Ice Palace layout (rooms 09E and 0BE), undoing the GBA-style changes
+;incsrc code/optional/original_ice_palace.asm
