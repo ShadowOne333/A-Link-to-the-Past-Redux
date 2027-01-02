@@ -22,7 +22,7 @@ OS := $(shell uname -s)
 # Default tool locations (for fallback)
 # ------------------------------------------------
 # Initialize variables for fallback binaries
-FALLBACK_ASAR := bin/asar-linux/asar-standalone
+FALLBACK_ASAR := bin/asar-linux/asar
 FALLBACK_FLIPS := bin/flips
 FALLBACK_SCOMPRESS := bin/scompress/scompress
 
